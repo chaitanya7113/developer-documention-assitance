@@ -1,15 +1,16 @@
 
 function WelcomeScreen() {
   return (
-   <div>
-     <section >
-      <h1>What can I help you learn?</h1>
+    <main className="flex flex-1 flex-col items-center justify-center px-4 text-center">
+      <h1 className="text-3xl font-semibold tracking-tight text-gray-900">
+        Welcome to DevDocs AI
+      </h1>
 
-      <p>
-        Ask questions about React, JavaScript, and developer documentation.
+      <p className="mt-3 max-w-lg text-sm leading-6 text-gray-500">
+        Ask questions about developer documentation and get clear,
+        documentation-based answers.
       </p>
-    </section>
-   </div>
+    </main>
   );
 }
 

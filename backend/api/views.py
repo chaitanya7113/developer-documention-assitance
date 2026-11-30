@@ -47,6 +47,12 @@ def merge_results(*result_groups):
 
     return merged
 
+@api_view(["GET"])
+def health_check(request):
+    return Response({
+        "status": "live",
+        "message": "Developer Documentation Assistant API is running",
+    })
 
 @api_view(["POST"])
 def chat(request):
