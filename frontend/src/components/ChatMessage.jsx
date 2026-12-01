@@ -20,9 +20,59 @@ function ChatMessage({ message }) {
             {message.content}
           </p>
         ) : (
-          <div className="prose prose-sm max-w-none">
-            <ReactMarkdown>{message.content}</ReactMarkdown>
-          </div>
+          
+<div className="max-w-none text-sm leading-7">
+  <ReactMarkdown
+    components={{
+      h1: ({ children }) => (
+        <h1 className="mb-4 mt-5 text-2xl font-bold text-white">
+          {children}
+        </h1>
+      ),
+      h2: ({ children }) => (
+        <h2 className="mb-3 mt-5 text-xl font-semibold text-white">
+          {children}
+        </h2>
+      ),
+      h3: ({ children }) => (
+        <h3 className="mb-2 mt-4 text-lg font-semibold text-white">
+          {children}
+        </h3>
+      ),
+      p: ({ children }) => (
+        <p className="mb-3 text-gray-200 last:mb-0">
+          {children}
+        </p>
+      ),
+      ul: ({ children }) => (
+        <ul className="mb-3 ml-5 list-disc space-y-1">
+          {children}
+        </ul>
+      ),
+      ol: ({ children }) => (
+        <ol className="mb-3 ml-5 list-decimal space-y-1">
+          {children}
+        </ol>
+      ),
+      li: ({ children }) => (
+        <li className="pl-1 text-gray-200">{children}</li>
+      ),
+      strong: ({ children }) => (
+        <strong className="font-semibold text-white">
+          {children}
+        </strong>
+      ),
+      code: ({ children }) => (
+        <code className="rounded bg-gray-950 px-1.5 py-0.5 text-sm text-blue-300">
+          {children}
+        </code>
+      ),
+    }}
+  >
+    {message.content}
+  </ReactMarkdown>
+</div>
+
         )}
       </div>
     </div>
