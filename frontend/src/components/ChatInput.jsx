@@ -12,7 +12,7 @@ function ChatInput({ question, setQuestion, handleSubmit, loading }) {
   };
   return (
     /* 1. Full-width sticky blur wrapper */
-    <div className="sticky bottom-0 z-50 w-full backdrop-blur-md bg-gray-900/80">
+    <div className="sticky bottom-0 z-50 w-full backdrop-blur-xs bg-gray-900/30">
       
       {/* 2. Centered container */}
       <div className="mx-auto w-full max-w-3xl px-4 pb-4">
