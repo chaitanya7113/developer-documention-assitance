@@ -30,7 +30,7 @@ function CodeBlock({ language, children }) {
         <button
           type="button"
           onClick={handleCopy}
-          className="test-xs text-gray-300 hover:text-white"
+          className="text-xs text-gray-300 hover:text-white"
         >
           {copied ? "Copied!" : "Copy"}
         </button>
