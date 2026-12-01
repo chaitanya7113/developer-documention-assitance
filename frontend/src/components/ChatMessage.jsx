@@ -1,4 +1,5 @@
-
+import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
+import { oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
 import ReactMarkdown from "react-markdown";
 
 function ChatMessage({ message }) {
@@ -62,11 +63,42 @@ function ChatMessage({ message }) {
           {children}
         </strong>
       ),
-      code: ({ children }) => (
-        <code className="rounded bg-gray-950 px-1.5 py-0.5 text-sm text-blue-300">
-          {children}
-        </code>
-      ),
+      
+code: ({ className, children, ...props }) => {
+  const match = /language-(\w+)/.exec(className || "");
+  const language = match ? match[1] : null;
+
+  // Fenced code block
+  if (language) {
+    return (
+      <SyntaxHighlighter
+        language={language}
+        style={oneDark}
+        PreTag="div"
+        customStyle={{
+          margin: "12px 0",
+          padding: "16px",
+          borderRadius: "12px",
+          fontSize: "13px",
+          overflowX: "auto",
+        }}
+      >
+        {String(children).replace(/\n$/, "")}
+      </SyntaxHighlighter>
+    );
+  }
+
+  // Inline code
+  return (
+    <code
+      className="rounded bg-gray-950 px-1.5 py-0.5 text-sm text-blue-300"
+      {...props}
+    >
+      {children}
+    </code>
+  );
+},
+
     }}
   >
     {message.content}
