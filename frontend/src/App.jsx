@@ -27,7 +27,7 @@ function App() {
     };
     checkBackendStatus();
 
-    // 2. Har 5 second (5000 ms) baad apne aap bar-bar chalega
+
     const interval = setInterval(checkBackendStatus, 30000);
 
     // 3. Component unmount / band hone par memory clean karega
@@ -71,10 +71,18 @@ function App() {
         }),
       });
 
-      const data = await response.json();
+      const responseText = await response.text();
+
+      let data = {};
+
+      try {
+        data = responseText ? JSON.parse(responseText) : {};
+      } catch {
+        throw new Error("Server returned an invalid response.");
+      }
 
       if (!response.ok) {
-        throw new Error(data.error || "Something went wrong.");
+        throw new Error(data.error || `Request failed (${response.status}).`);
       }
 
       const assistantMessage = {
