@@ -1,5 +1,5 @@
 
-import { useState, useEffect, use } from "react";
+import { useState, useEffect } from "react";
 import ChatHeader from "./components/ChatHeader";
 import WelcomeScreen from "./components/WelcomeScreen";
 import ChatInput from "./components/ChatInput";
@@ -32,7 +32,7 @@ function App() {
 
     // 3. Component unmount / band hone par memory clean karega
     return () => clearInterval(interval);
-  }, []); // Check every 5 seconds
+  }, []); // Check every 30 seconds
 
   const handleSubmit = async (event) => {
     event.preventDefault();
