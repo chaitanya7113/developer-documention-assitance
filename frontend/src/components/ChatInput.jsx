@@ -22,7 +22,7 @@ function ChatInput({ question, setQuestion, handleSubmit, loading }) {
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
               placeholder="Ask a question about developer documentation..."
-              rows={1}
+              rows={2}
               disabled={loading}
               onKeyDown={handleKeyDown}
               className="max-h-40 min-h-9.5 flex-1 resize-none bg-transparent py-1.5 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 disabled:cursor-not-allowed"

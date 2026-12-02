@@ -1,5 +1,5 @@
 
-import { useState,useEffect, use } from "react";
+import { useState, useEffect, use } from "react";
 import ChatHeader from "./components/ChatHeader";
 import WelcomeScreen from "./components/WelcomeScreen";
 import ChatInput from "./components/ChatInput";
@@ -13,26 +13,26 @@ function App() {
   const [live, setLive] = useState(false); // State to track if the backend is live
 
   useEffect(() => {
-      const checkBackendStatus = async () => {
-        try {
-          const response = await fetch("/api/health-check/");
-          if (response.ok) {
-            setLive(true);
-          } else {
-            setLive(false);
-          }
-        } catch (err) {
+    const checkBackendStatus = async () => {
+      try {
+        const response = await fetch("/api/health-check/");
+        if (response.ok) {
+          setLive(true);
+        } else {
           setLive(false);
         }
-      };
-      checkBackendStatus();
+      } catch (err) {
+        setLive(false);
+      }
+    };
+    checkBackendStatus();
 
-      // 2. Har 5 second (5000 ms) baad apne aap bar-bar chalega
+    // 2. Har 5 second (5000 ms) baad apne aap bar-bar chalega
     const interval = setInterval(checkBackendStatus, 30000);
 
     // 3. Component unmount / band hone par memory clean karega
     return () => clearInterval(interval);
-    }, []); // Check every 5 seconds
+  }, []); // Check every 5 seconds
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -58,7 +58,7 @@ function App() {
     setLoading(true);
     setError("");
 
-    
+
 
     try {
       const response = await fetch("/api/chat/", {
@@ -90,7 +90,11 @@ function App() {
       ]);
 
     } catch (err) {
-      setError(err.message || "Failed to connect to the backend.");
+      if (err instanceof Error) {
+        setError("Unable to connect to the server. Please try again later.");
+      } else {
+        setError(err.messages || "An unexpected error occurred.");
+      }
     } finally {
       setLoading(false);
     }
@@ -110,9 +114,28 @@ function App() {
       )}
 
       {error && (
-        <p className="mx-auto mb-2 text-sm text-red-600" role="alert">
-          {error}
-        </p>
+        <div
+          className="mx-4 mb-3 rounded-xl border border-red-500/30 bg-red-500/10 p-4 sm:mx-auto sm:w-full sm:max-w-3xl"
+          role="alert"
+        >
+          <div className="flex items-start gap-3">
+            <span className="text-red-400 text-xl">⚠</span>
+
+            <div>
+              <h3 className="text-sm font-semibold text-red-400">
+                Connection Error
+              </h3>
+
+              <p className="mt-1 text-sm text-red-300">
+                {error}
+              </p>
+
+              <p className="mt-1 text-xs text-gray-400">
+                Check your connection or try again later.
+              </p>
+            </div>
+          </div>
+        </div>
       )}
 
       <ChatInput
