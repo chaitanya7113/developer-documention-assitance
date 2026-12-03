@@ -1,0 +1,229 @@
+
+import json
+import re
+from pathlib import Path
+from collections import defaultdict
+
+from rag.embeddings import create_query_embedding
+from rag.query_intent import detect_query_intent
+from rag.reranker import rerank_results
+from services.qdrant_service import search_combined_chunks
+
+
+DATASET_PATH = Path("evaluation/dataset.json")
+TOP_K = 5
+
+
+def normalize_source(path):
+    """Normalize documentation paths for consistent comparison."""
+    if not path:
+        return ""
+
+    path = str(path).replace("\\", "/").strip()
+    return Path(path).name
+
+
+def extract_function_candidates(question):
+    """Use the same function-name extraction as the existing API."""
+    pattern = r"\b[A-Za-z_$][A-Za-z0-9_$]*[A-Z][A-Za-z0-9_$]*\b"
+    return list(dict.fromkeys(re.findall(pattern, question)))
+
+
+def load_dataset():
+    with open(DATASET_PATH, encoding="utf-8") as file:
+        dataset = json.load(file)
+
+    if not isinstance(dataset, list):
+        raise ValueError("Dataset must be a JSON list.")
+
+    if len(dataset) != 30:
+        raise ValueError(
+            f"Expected exactly 30 test cases, found {len(dataset)}."
+        )
+
+    ids = [item.get("id") for item in dataset]
+
+    if len(ids) != len(set(ids)):
+        raise ValueError("Duplicate test case IDs found.")
+
+    required_fields = {
+        "id", "question", "expected_answer", "expected_source"
+    }
+
+    for item in dataset:
+        if not required_fields.issubset(item):
+            raise ValueError(
+                f"Missing fields in test case ID: {item.get('id')}"
+            )
+
+        if not isinstance(item["question"], str) or not item["question"].strip():
+            raise ValueError(f"Invalid question in ID: {item['id']}")
+
+        if not isinstance(item["expected_source"], list):
+            raise ValueError(
+                f"expected_source must be a list in ID: {item['id']}"
+            )
+
+    return dataset
+
+
+def evaluate_question(item):
+    question = item["question"]
+    expected_sources = {
+        normalize_source(source)
+        for source in item["expected_source"]
+        if normalize_source(source)
+    }
+
+    # Same query processing logic as the existing API
+    intent = detect_query_intent(question)
+    function_names = extract_function_candidates(question)
+
+    include_code = intent in ["code_example", "both"]
+
+    query_vector = create_query_embedding(question)
+
+    candidate_results = search_combined_chunks(
+        query_vector=query_vector,
+        function_names=function_names,
+        include_code=include_code,
+        limit=20,
+    )
+
+    # Keep raw top-5 reranked results.
+    # Do NOT apply the API's score threshold here.
+    reranked_results = rerank_results(
+        question=question,
+        results=candidate_results,
+        top_k=TOP_K,
+        prefer_code=include_code,
+        function_names=function_names,
+    )
+
+    retrieved_sources = []
+
+    for result in reranked_results:
+        payload = result.get("payload") or {}
+        source = normalize_source(payload.get("file"))
+
+        if source:
+            retrieved_sources.append(source)
+
+    return {
+        "id": item["id"],
+        "question": question,
+        "expected_sources": expected_sources,
+        "retrieved_sources": retrieved_sources,
+        "supported": bool(expected_sources),
+    }
+
+
+def calculate_metrics(results):
+    supported = [r for r in results if r["supported"]]
+    unsupported = [r for r in results if not r["supported"]]
+
+    if not supported:
+        raise ValueError("No supported questions found.")
+
+    accuracy_hits = 0
+    recall_totals = {1: 0.0, 3: 0.0, 5: 0.0}
+    reciprocal_ranks = []
+
+    for result in supported:
+        expected = result["expected_sources"]
+        retrieved = result["retrieved_sources"]
+
+        # Retrieval Accuracy: relevant source at rank 1
+        if retrieved and retrieved[0] in expected:
+            accuracy_hits += 1
+
+        # Recall@K: source-level recall, counting unique files
+        for k in [1, 3, 5]:
+            top_k_sources = set(retrieved[:k])
+            relevant_found = len(expected.intersection(top_k_sources))
+
+            recall_totals[k] += relevant_found / len(expected)
+
+        # MRR: reciprocal rank of first relevant source
+        first_relevant_rank = None
+
+        for rank, source in enumerate(retrieved, start=1):
+            if source in expected:
+                first_relevant_rank = rank
+                break
+
+        reciprocal_rank = (
+            1 / first_relevant_rank
+            if first_relevant_rank is not None
+            else 0.0
+        )
+
+        reciprocal_ranks.append(reciprocal_rank)
+
+    total_supported = len(supported)
+
+    return {
+        "supported_questions": total_supported,
+        "unsupported_questions": len(unsupported),
+        "retrieval_accuracy": accuracy_hits / total_supported,
+        "retrieval_accuracy_hits": accuracy_hits,
+        "recall_at_1": recall_totals[1] / total_supported,
+        "recall_at_3": recall_totals[3] / total_supported,
+        "recall_at_5": recall_totals[5] / total_supported,
+        "mrr": sum(reciprocal_ranks) / total_supported,
+    }
+
+
+def main():
+    dataset = load_dataset()
+
+    print("Dataset validation successful.")
+    print("Total test cases:", len(dataset))
+    print("Unique IDs:", len({item["id"] for item in dataset}))
+
+    results = []
+
+    for item in dataset:
+        print(f"\nEvaluating test case {item['id']}: {item['question']}")
+
+        result = evaluate_question(item)
+        results.append(result)
+
+        if result["supported"]:
+            print("Expected:", sorted(result["expected_sources"]))
+            print("Retrieved:", result["retrieved_sources"])
+        else:
+            print("Unsupported question: evaluated separately.")
+
+    metrics = calculate_metrics(results)
+
+    print("\n" + "=" * 55)
+    print("PHASE 9.2 — RETRIEVAL EVALUATION RESULTS")
+    print("=" * 55)
+
+    print(
+        f"Supported questions: "
+        f"{metrics['supported_questions']}"
+    )
+    print(
+        f"Unsupported questions: "
+        f"{metrics['unsupported_questions']}"
+    )
+
+    print(
+        f"\nRetrieval Accuracy: "
+        f"{metrics['retrieval_accuracy_hits']}/"
+        f"{metrics['supported_questions']} "
+        f"({metrics['retrieval_accuracy'] * 100:.2f}%)"
+    )
+
+    print(f"Recall@1: {metrics['recall_at_1'] * 100:.2f}%")
+    print(f"Recall@3: {metrics['recall_at_3'] * 100:.2f}%")
+    print(f"Recall@5: {metrics['recall_at_5'] * 100:.2f}%")
+
+    print(f"MRR: {metrics['mrr']:.4f}")
+    print("=" * 55)
+
+
+if __name__ == "__main__":
+    main()

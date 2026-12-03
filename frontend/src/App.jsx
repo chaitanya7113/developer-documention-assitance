@@ -82,6 +82,11 @@ function App() {
       }
 
       if (!response.ok) {
+
+        if ([502, 503, 504].includes(response.status)) {
+          throw new Error("BACKEND_UNAVAILABLE");
+        }
+
         throw new Error(data.error || `Request failed (${response.status}).`);
       }
 
@@ -98,10 +103,24 @@ function App() {
       ]);
 
     } catch (err) {
-      if (err instanceof Error) {
-        setError("Unable to connect to the server. Please try again later.");
-      } else {
-        setError(err.messages || "An unexpected error occurred.");
+      if (err instanceof TypeError) {
+        setError({
+          title: "Connection Problem",
+          message: "Unable to reach the server.",
+          hint: "Check your internet connection or make sure the backend server is running.",
+        });
+      } else if (err.message === "BACKEND_UNAVAILABLE") {
+    setError({
+      title: "Backend Unavailable",
+      message: "Our backend server is currently unavailable.",
+      hint: "Please make sure the Django server is running and try again.",
+    });
+  } else {
+        setError({
+          title: "Request Failed",
+          message: err.message || "An unexpected error occurred.",
+          hint: "Please try again.",
+        });
       }
     } finally {
       setLoading(false);
@@ -127,19 +146,19 @@ function App() {
           role="alert"
         >
           <div className="flex items-start gap-3">
-            <span className="text-red-400 text-xl">⚠</span>
+            <span className="text-xl text-red-400">⚠</span>
 
             <div>
               <h3 className="text-sm font-semibold text-red-400">
-                Connection Error
+                {error.title}
               </h3>
 
               <p className="mt-1 text-sm text-red-300">
-                {error}
+                {error.message}
               </p>
 
               <p className="mt-1 text-xs text-gray-400">
-                Check your connection or try again later.
+                {error.hint}
               </p>
             </div>
           </div>
