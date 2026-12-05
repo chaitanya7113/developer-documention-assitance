@@ -1,0 +1,242 @@
+[
+    {
+        "id": 1,
+        "question": "What is useEffect in React?",
+        "expected_answer": "useEffect is a React Hook that lets you synchronize a component with an external system.",
+        "expected_source": [
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "How does useEffect cleanup work?",
+        "expected_answer": "The cleanup function runs before an effect re-runs and when the component unmounts.",
+        "expected_source": [
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "How do I use an undocumented React feature?",
+        "expected_answer": "I couldn't find the answer in the provided documentation.",
+        "expected_source": []
+    },
+    {
+        "id": 4,
+        "question": "How do I initialize state using useState?",
+        "expected_answer": "useState is a React Hook that lets a component add and manage state. It returns the current state value and a setter function.",
+        "expected_source": [
+            "react/reference/react/useState.md"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "How can I update state based on its previous value?",
+        "expected_answer": "Pass an updater function to the state setter. React will use the previous state to calculate the next state.",
+        "expected_source": [
+            "react/reference/react/useState.md"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Why does a state variable not update immediately after calling its setter?",
+        "expected_answer": "State behaves like a snapshot for a particular render. Calling a setter requests another render but does not change the state variable in the currently running code.",
+        "expected_source": [
+            "react/learn/state-as-a-snapshot.md"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "How do I update an object stored in React state?",
+        "expected_answer": "Create a new object using the spread syntax and pass it to the state setter instead of directly modifying the existing object.",
+        "expected_source": [
+            "react/learn/updating-objects-in-state.md"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "How do I add an item to an array stored in React state?",
+        "expected_answer": "Create a new array containing the existing items and the new item, for example by using the spread syntax. Do not mutate the existing array.",
+        "expected_source": [
+            "react/learn/updating-arrays-in-state.md"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "What are props in React?",
+        "expected_answer": "Props are inputs passed from a parent component to a child component. They allow components to receive and use data from their parent.",
+        "expected_source": [
+            "react/learn/passing-props-to-a-component.md"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "How do I pass a function as a prop to a child component?",
+        "expected_answer": "Pass the function as a prop from the parent component. The child component can receive that function and call it when needed.",
+        "expected_source": [
+            "react/learn/passing-props-to-a-component.md"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "How do I handle click events in React?",
+        "expected_answer": "Use the onClick event prop on a JSX element and pass a function as its event handler.",
+        "expected_source": [
+            "react/learn/responding-to-events.md"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "How can I prevent the default behavior of a form submission in React?",
+        "expected_answer": "Call preventDefault() on the event object inside the form submission handler to prevent the browser's default form submission behavior.",
+        "expected_source": [
+            "react/learn/responding-to-events.md"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "How does conditional rendering work in React?",
+        "expected_answer": "React supports conditional rendering using regular JavaScript conditions, including if statements, the conditional operator, and logical AND.",
+        "expected_source": [
+            "react/learn/conditional-rendering.md"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Why does React require keys when rendering lists?",
+        "expected_answer": "Keys help React identify which items have changed, been added, or been removed in a list. Each item should have a stable and unique key among its siblings.",
+        "expected_source": [
+            "react/learn/rendering-lists.md"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is useRef in React?",
+        "expected_answer": "useRef is a React Hook that lets a component reference a value that is not needed for rendering. It returns an object with a current property.",
+        "expected_source": [
+            "react/reference/react/useRef.md"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "How can I access a DOM element using useRef?",
+        "expected_answer": "Create a ref using useRef, attach it to a JSX element with the ref attribute, and access the DOM element through ref.current.",
+        "expected_source": [
+            "react/learn/manipulating-the-dom-with-refs.md"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What is the difference between useState and useRef?",
+        "expected_answer": "Updating state triggers a re-render, while changing ref.current does not trigger a re-render. State is used for values needed during rendering, while refs hold values that are not needed for rendering.",
+        "expected_source": [
+            "react/reference/react/useState.md",
+            "react/reference/react/useRef.md"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "What does useContext do in React?",
+        "expected_answer": "useContext is a React Hook that lets a component read and subscribe to context from a parent component.",
+        "expected_source": [
+            "react/reference/react/useContext.md"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "How can I share data between deeply nested React components using context?",
+        "expected_answer": "Create a context, provide its value using a context provider, and read that value in descendant components using useContext.",
+        "expected_source": [
+            "react/learn/passing-data-deeply-with-context.md"
+        ]
+    },
+    {
+        "id": 20,
+        "question": "What is useReducer used for in React?",
+        "expected_answer": "useReducer is a React Hook that lets a component manage state using a reducer function. It returns the current state and a dispatch function.",
+        "expected_source": [
+            "react/reference/react/useReducer.md"
+        ]
+    },
+    {
+        "id": 21,
+        "question": "What is the purpose of the dispatch function in useReducer?",
+        "expected_answer": "The dispatch function sends an action to the reducer. The reducer uses the current state and action to calculate the next state.",
+        "expected_source": [
+            "react/reference/react/useReducer.md"
+        ]
+    },
+    {
+        "id": 22,
+        "question": "What is useMemo in React?",
+        "expected_answer": "useMemo is a React Hook that caches the result of a calculation between renders until its dependencies change.",
+        "expected_source": [
+            "react/reference/react/useMemo.md"
+        ]
+    },
+    {
+        "id": 23,
+        "question": "What is useCallback in React?",
+        "expected_answer": "useCallback is a React Hook that caches a function definition between renders until its dependencies change.",
+        "expected_source": [
+            "react/reference/react/useCallback.md"
+        ]
+    },
+    {
+        "id": 24,
+        "question": "When does a useEffect run if no dependency array is provided?",
+        "expected_answer": "If the dependency argument is omitted, the Effect runs after every commit of the component.",
+        "expected_source": [
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 25,
+        "question": "What happens when an empty dependency array is passed to useEffect?",
+        "expected_answer": "An empty dependency array means the Effect has no reactive dependencies. It does not re-run because of changes to component props or state.",
+        "expected_source": [
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 26,
+        "question": "Why should I specify dependencies in useEffect?",
+        "expected_answer": "The dependency list tells React which reactive values used by the Effect should be compared with their previous values. The Effect re-runs when a dependency changes.",
+        "expected_source": [
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 27,
+        "question": "Why does React run an extra Effect setup and cleanup cycle in Strict Mode?",
+        "expected_answer": "In development, Strict Mode runs an extra setup and cleanup cycle to check that the Effect cleanup correctly mirrors and reverses the setup logic.",
+        "expected_source": [
+            "react/reference/react/StrictMode.md",
+            "react/reference/react/useEffect.md"
+        ]
+    },
+    {
+        "id": 28,
+        "question": "What is a custom Hook in React?",
+        "expected_answer": "A custom Hook is a JavaScript function whose name starts with use and that can call other Hooks. It allows components to reuse stateful logic.",
+        "expected_source": [
+            "react/learn/reusing-logic-with-custom-hooks.md"
+        ]
+    },
+    {
+        "id": 29,
+        "question": "How can I share state between two React components?",
+        "expected_answer": "Move the shared state to their closest common parent and pass the state and event handlers down to the child components through props. This is known as lifting state up.",
+        "expected_source": [
+            "react/learn/sharing-state-between-components.md"
+        ]
+    },
+    {
+        "id": 30,
+        "question": "How can I avoid using useEffect for values calculated from existing props or state?",
+        "expected_answer": "Calculate the value during rendering instead of storing it in state and updating it through an Effect. This avoids an unnecessary extra render.",
+        "expected_source": [
+            "react/learn/you-might-not-need-an-effect.md"
+        ]
+    }
+]

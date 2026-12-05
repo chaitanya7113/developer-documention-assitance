@@ -174,6 +174,75 @@ def calculate_metrics(results):
     }
 
 
+
+def print_question_analysis(results):
+    print("\n" + "=" * 75)
+    print("INDIVIDUAL QUESTION ANALYSIS")
+    print("=" * 75)
+
+    for result in results:
+        question_id = result["id"]
+
+        if not result["supported"]:
+            print(f"\nID: {question_id} | UNSUPPORTED")
+            print("Question:", result["question"])
+            continue
+
+        expected = result["expected_sources"]
+        retrieved = result["retrieved_sources"]
+
+        # Find first relevant source rank
+        first_relevant_rank = next(
+            (
+                rank
+                for rank, source in enumerate(retrieved, start=1)
+                if source in expected
+            ),
+            None
+        )
+
+        # Calculate per-question Recall@K
+        recall_values = {}
+
+        for k in [1, 3, 5]:
+            top_k_sources = set(retrieved[:k])
+            relevant_found = len(expected.intersection(top_k_sources))
+
+            recall_values[k] = relevant_found / len(expected)
+
+        reciprocal_rank = (
+            1 / first_relevant_rank
+            if first_relevant_rank is not None
+            else 0.0
+        )
+
+        # Classify question
+        if first_relevant_rank == 1:
+            status = "SUCCESSFUL"
+        elif first_relevant_rank is not None:
+            status = "PARTIAL"
+        else:
+            status = "FAILED"
+
+        print(f"\nID: {question_id} | {status}")
+        print("Question:", result["question"])
+        print("Expected Sources:", sorted(expected))
+
+        print("Retrieved Top 5:")
+        for rank, source in enumerate(retrieved, start=1):
+            marker = " <-- RELEVANT" if source in expected else ""
+            print(f"  Rank {rank}: {source}{marker}")
+
+        print("First Relevant Rank:", first_relevant_rank or "Not Found")
+        print(f"Recall@1: {recall_values[1]:.2f}")
+        print(f"Recall@3: {recall_values[3]:.2f}")
+        print(f"Recall@5: {recall_values[5]:.2f}")
+        print(f"Reciprocal Rank: {reciprocal_rank:.4f}")
+
+    print("\n" + "=" * 75)
+
+
+
 def main():
     dataset = load_dataset()
 
@@ -194,6 +263,8 @@ def main():
             print("Retrieved:", result["retrieved_sources"])
         else:
             print("Unsupported question: evaluated separately.")
+
+    print_question_analysis(results)
 
     metrics = calculate_metrics(results)
 
@@ -227,3 +298,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
