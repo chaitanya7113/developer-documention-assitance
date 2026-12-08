@@ -71,7 +71,8 @@
     },
     {
         "id": 10,
-        "question": "How do I pass a function as a prop to a child component?",
+        
+        "question": "In React, how can I pass a function from a parent component to a child component through props? Explain how the child component receives the function, how it can invoke that function, and demonstrate the process with a practical example using an event handler such as onClick.",
         "expected_answer": "Pass the function as a prop from the parent component. The child component can receive that function and call it when needed.",
         "expected_source": [
             "react/learn/passing-props-to-a-component.md"
@@ -87,7 +88,7 @@
     },
     {
         "id": 12,
-        "question": "How can I prevent the default behavior of a form submission in React?",
+        "question": "In React, how can I prevent a form from performing its default browser submission behavior, such as reloading the page when the user submits it? Explain how to use the preventDefault() method inside the form's onSubmit event handler and provide a practical code example.",
         "expected_answer": "Call preventDefault() on the event object inside the form submission handler to prevent the browser's default form submission behavior.",
         "expected_source": [
             "react/learn/responding-to-events.md"
