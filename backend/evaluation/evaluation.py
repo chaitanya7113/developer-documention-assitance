@@ -100,6 +100,65 @@ def evaluate_question(item):
         function_names=function_names,
     )
 
+        # Diagnostic output for failed test cases only
+    if item["id"] in [10, 12]:
+        print("\n" + "=" * 60)
+        print(f"RETRIEVAL DIAGNOSTIC — ID {item['id']}")
+        print("=" * 60)
+
+        print("Detected Intent:", intent)
+        print("Function Names:", function_names)
+        print("Include Code:", include_code)
+        print("Expected Sources:", sorted(expected_sources))
+
+        # Raw combined Qdrant candidates
+        candidate_sources = []
+
+        print("\n--- RAW CANDIDATES ---")
+        print("Total Candidates:", len(candidate_results))
+
+        for index, candidate in enumerate(candidate_results, start=1):
+            payload = candidate.payload or {}
+            source = normalize_source(payload.get("file"))
+
+            if source:
+                candidate_sources.append(source)
+
+            print(f"\nCandidate {index}")
+            print("File:", source)
+            print("Qdrant Score:", candidate.score)
+            print("Chunk ID:", payload.get("chunk_id"))
+            print("Section:", payload.get("section"))
+            print("Has Code:", payload.get("has_code"))
+
+        found_in_candidates = bool(
+            expected_sources.intersection(candidate_sources)
+        )
+
+        print("\nExpected Source Found in Candidates:", found_in_candidates)
+
+        # Reranked top-5
+        print("\n--- RERANKED TOP 5 ---")
+
+        for rank, result in enumerate(reranked_results, start=1):
+            payload = result.get("payload") or {}
+
+            print(f"\nRank: {rank}")
+            print("File:", normalize_source(payload.get("file")))
+            print("Cross Encoder Score:", result.get("cross_encoder_score"))
+            print("Qdrant Score:", result.get("qdrant_score"))
+            print("Chunk ID:", payload.get("chunk_id"))
+
+        reranked_sources = [
+            normalize_source((result.get("payload") or {}).get("file"))
+            for result in reranked_results
+        ]
+
+        found_in_top5 = bool(expected_sources.intersection(reranked_sources))
+
+        print("\nExpected Source Found in Reranked Top 5:", found_in_top5)
+        print("=" * 60)
+
     retrieved_sources = []
 
     for result in reranked_results:
