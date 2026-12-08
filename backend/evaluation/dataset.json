@@ -239,5 +239,561 @@
         "expected_source": [
             "react/learn/you-might-not-need-an-effect.md"
         ]
+    },
+    {
+        "id": 31,
+        "question": "What is the purpose of useLayoutEffect in React?",
+        "expected_answer": "useLayoutEffect runs after DOM mutations but before the browser repaints, allowing layout measurement and synchronous visual updates.",
+        "expected_source": [
+            "react/reference/react/useLayoutEffect.md"
+        ]
+    },
+    {
+        "id": 32,
+        "question": "How is useInsertionEffect different from useEffect?",
+        "expected_answer": "useInsertionEffect is intended mainly for CSS-in-JS libraries to insert styles before layout Effects; it is not a general replacement for useEffect.",
+        "expected_source": [
+            "react/reference/react/useInsertionEffect.md"
+        ]
+    },
+    {
+        "id": 33,
+        "question": "How can I memoize a calculation between React renders?",
+        "expected_answer": "Use useMemo to cache a calculation result and recompute it when a dependency changes.",
+        "expected_source": [
+            "react/reference/react/useMemo.md"
+        ]
+    },
+    {
+        "id": 34,
+        "question": "How can I cache a callback function between renders?",
+        "expected_answer": "Use useCallback to cache a function definition until its dependencies change.",
+        "expected_source": [
+            "react/reference/react/useCallback.md"
+        ]
+    },
+    {
+        "id": 35,
+        "question": "How can I mark a state update as non-urgent?",
+        "expected_answer": "Use useTransition to mark updates as transitions so React can keep urgent interactions responsive.",
+        "expected_source": [
+            "react/reference/react/useTransition.md"
+        ]
+    },
+    {
+        "id": 36,
+        "question": "What does useDeferredValue do?",
+        "expected_answer": "useDeferredValue lets a component defer updating a non-critical part of its UI while urgent updates are processed first.",
+        "expected_source": [
+            "react/reference/react/useDeferredValue.md"
+        ]
+    },
+    {
+        "id": 37,
+        "question": "How can a component read a context value?",
+        "expected_answer": "Call useContext with a context object to read the value from the closest matching provider above the component.",
+        "expected_source": [
+            "react/reference/react/useContext.md"
+        ]
+    },
+    {
+        "id": 38,
+        "question": "How do I create context to share a value across components?",
+        "expected_answer": "Create a context with createContext, provide its value, and read it in descendants with useContext.",
+        "expected_source": [
+            "react/reference/react/createContext.md"
+        ]
+    },
+    {
+        "id": 39,
+        "question": "What is the useId Hook used for?",
+        "expected_answer": "useId generates unique IDs useful for accessibility relationships such as labels and form controls.",
+        "expected_source": [
+            "react/reference/react/useId.md"
+        ]
+    },
+    {
+        "id": 40,
+        "question": "How can a component expose a custom handle through a ref?",
+        "expected_answer": "useImperativeHandle customizes the value exposed through a ref, allowing selected imperative methods or values to be exposed.",
+        "expected_source": [
+            "react/reference/react/useImperativeHandle.md"
+        ]
+    },
+    {
+        "id": 41,
+        "question": "What does useSyncExternalStore do?",
+        "expected_answer": "It lets a component subscribe to an external store and read its snapshot safely during rendering.",
+        "expected_source": [
+            "react/reference/react/useSyncExternalStore.md"
+        ]
+    },
+    {
+        "id": 42,
+        "question": "How can a custom Hook show a debug label in React DevTools?",
+        "expected_answer": "Use useDebugValue inside a custom Hook to display a readable label or formatted value in React DevTools.",
+        "expected_source": [
+            "react/reference/react/useDebugValue.md"
+        ]
+    },
+    {
+        "id": 43,
+        "question": "What is the lazy function used for?",
+        "expected_answer": "lazy defers loading a component's code until React first needs to render that component.",
+        "expected_source": [
+            "react/reference/react/lazy.md"
+        ]
+    },
+    {
+        "id": 44,
+        "question": "How does Suspense display a fallback?",
+        "expected_answer": "Suspense displays its fallback while a child suspends, then renders the child when the required content is available.",
+        "expected_source": [
+            "react/reference/react/Suspense.md"
+        ]
+    },
+    {
+        "id": 45,
+        "question": "What does React.memo do?",
+        "expected_answer": "memo can let React skip re-rendering a component when its props have not changed.",
+        "expected_source": [
+            "react/reference/react/memo.md"
+        ]
+    },
+    {
+        "id": 46,
+        "question": "How can I render children into a different DOM node?",
+        "expected_answer": "createPortal renders React children into a different DOM node while preserving their place in the React tree.",
+        "expected_source": [
+            "react/reference/react-dom/createPortal.md"
+        ]
+    },
+    {
+        "id": 47,
+        "question": "What does flushSync do?",
+        "expected_answer": "flushSync forces React to flush updates inside its callback synchronously and is intended as a last resort for integrations.",
+        "expected_source": [
+            "react/reference/react-dom/flushSync.md"
+        ]
+    },
+    {
+        "id": 48,
+        "question": "How do I create a React root in the browser?",
+        "expected_answer": "Use createRoot with a DOM node, then call root.render to display a React tree there.",
+        "expected_source": [
+            "react/reference/react-dom/client/createRoot.md"
+        ]
+    },
+    {
+        "id": 49,
+        "question": "How can React attach to HTML rendered on the server?",
+        "expected_answer": "Use hydrateRoot to attach React to existing server-generated HTML instead of creating a new root.",
+        "expected_source": [
+            "react/reference/react-dom/client/hydrateRoot.md"
+        ]
+    },
+    {
+        "id": 50,
+        "question": "What is StrictMode used for?",
+        "expected_answer": "StrictMode enables additional development-only checks that help reveal bugs, including issues with Effects and deprecated APIs.",
+        "expected_source": [
+            "react/reference/react/StrictMode.md"
+        ]
+    },
+    {
+        "id": 51,
+        "question": "How can I measure rendering performance of a component tree?",
+        "expected_answer": "Use the Profiler component to measure rendering performance for the tree it wraps.",
+        "expected_source": [
+            "react/reference/react/Profiler.md"
+        ]
+    },
+    {
+        "id": 52,
+        "question": "What is a Fragment in React?",
+        "expected_answer": "A Fragment groups multiple children without adding an extra DOM element.",
+        "expected_source": [
+            "react/reference/react/Fragment.md"
+        ]
+    },
+    {
+        "id": 53,
+        "question": "How do I define a class component?",
+        "expected_answer": "A class component is a JavaScript class that extends React.Component and implements a render method.",
+        "expected_source": [
+            "react/reference/react/Component.md"
+        ]
+    },
+    {
+        "id": 54,
+        "question": "What does PureComponent do?",
+        "expected_answer": "PureComponent shallowly compares props and state to help avoid unnecessary re-renders.",
+        "expected_source": [
+            "react/reference/react/PureComponent.md"
+        ]
+    },
+    {
+        "id": 55,
+        "question": "How can I check whether a value is a React element?",
+        "expected_answer": "Use isValidElement to check whether a value is a React element.",
+        "expected_source": [
+            "react/reference/react/isValidElement.md"
+        ]
+    },
+    {
+        "id": 56,
+        "question": "What does cloneElement do?",
+        "expected_answer": "cloneElement creates a new React element based on an existing element, optionally overriding props and children.",
+        "expected_source": [
+            "react/reference/react/cloneElement.md"
+        ]
+    },
+    {
+        "id": 57,
+        "question": "How can I create a React element without JSX?",
+        "expected_answer": "Use createElement with a component or tag type, props, and optional children.",
+        "expected_source": [
+            "react/reference/react/createElement.md"
+        ]
+    },
+    {
+        "id": 58,
+        "question": "What is createRef used for?",
+        "expected_answer": "createRef creates a ref object with a current property that can be attached to a React element or class component.",
+        "expected_source": [
+            "react/reference/react/createRef.md"
+        ]
+    },
+    {
+        "id": 59,
+        "question": "How can I render a component only when a condition is true?",
+        "expected_answer": "Use JavaScript conditional logic such as if statements, the conditional operator, or logical AND.",
+        "expected_source": [
+            "react/learn/conditional-rendering.md"
+        ]
+    },
+    {
+        "id": 60,
+        "question": "Why should list items have stable keys?",
+        "expected_answer": "Keys help React match list items between renders and track inserted, removed, or reordered items.",
+        "expected_source": [
+            "react/learn/rendering-lists.md"
+        ]
+    },
+    {
+        "id": 61,
+        "question": "How do I render an array as a list of React elements?",
+        "expected_answer": "Use array methods such as map to create React elements and provide each element with a key.",
+        "expected_source": [
+            "react/learn/rendering-lists.md"
+        ]
+    },
+    {
+        "id": 62,
+        "question": "How can I keep a component's rendering logic pure?",
+        "expected_answer": "A component should return the same JSX for the same inputs and avoid changing values or performing side effects during rendering.",
+        "expected_source": [
+            "react/learn/keeping-components-pure.md"
+        ]
+    },
+    {
+        "id": 63,
+        "question": "What does it mean that React state is a component's memory?",
+        "expected_answer": "State lets a component retain information between renders; React associates state with a component's position in the render tree.",
+        "expected_source": [
+            "react/learn/state-a-components-memory.md"
+        ]
+    },
+    {
+        "id": 64,
+        "question": "Why does React state behave like a snapshot?",
+        "expected_answer": "Each render receives a state snapshot. Calling a setter schedules a future render and does not mutate the variable in the current render's code.",
+        "expected_source": [
+            "react/learn/state-as-a-snapshot.md"
+        ]
+    },
+    {
+        "id": 65,
+        "question": "How does React process multiple state updates in one event handler?",
+        "expected_answer": "React queues state updates and processes them after the event handler; updater functions are applied in sequence.",
+        "expected_source": [
+            "react/learn/queueing-a-series-of-state-updates.md"
+        ]
+    },
+    {
+        "id": 66,
+        "question": "How can component state be reset when switching views?",
+        "expected_answer": "React preserves state for the same component at the same tree position; changing component identity or position can reset it.",
+        "expected_source": [
+            "react/learn/preserving-and-resetting-state.md"
+        ]
+    },
+    {
+        "id": 67,
+        "question": "How should I decide what state to store?",
+        "expected_answer": "Choose a minimal state structure, avoid redundant values, and keep related state together when it changes together.",
+        "expected_source": [
+            "react/learn/choosing-the-state-structure.md"
+        ]
+    },
+    {
+        "id": 68,
+        "question": "What is lifting state up?",
+        "expected_answer": "Move shared state to the closest common parent, then pass state and event handlers to child components through props.",
+        "expected_source": [
+            "react/learn/sharing-state-between-components.md"
+        ]
+    },
+    {
+        "id": 69,
+        "question": "When is a reducer useful instead of multiple useState calls?",
+        "expected_answer": "A reducer can centralize complex state update logic when related updates are driven by different actions.",
+        "expected_source": [
+            "react/learn/extracting-state-logic-into-a-reducer.md"
+        ]
+    },
+    {
+        "id": 70,
+        "question": "How can reducer state be shared through context?",
+        "expected_answer": "Place reducer state and dispatch in context providers so nested components can read state and dispatch actions.",
+        "expected_source": [
+            "react/learn/scaling-up-with-reducer-and-context.md"
+        ]
+    },
+    {
+        "id": 71,
+        "question": "How do I write a custom Hook to reuse stateful logic?",
+        "expected_answer": "Create a JavaScript function whose name starts with use and call other Hooks inside it.",
+        "expected_source": [
+            "react/learn/reusing-logic-with-custom-hooks.md"
+        ]
+    },
+    {
+        "id": 72,
+        "question": "How can a component synchronize with an external system?",
+        "expected_answer": "Use an Effect to synchronize with an external system and return cleanup logic when synchronization must be undone.",
+        "expected_source": [
+            "react/learn/synchronizing-with-effects.md"
+        ]
+    },
+    {
+        "id": 73,
+        "question": "What is the lifecycle of a React Effect?",
+        "expected_answer": "An Effect starts synchronization after a commit, cleans up before re-synchronizing when dependencies change, and cleans up when removed.",
+        "expected_source": [
+            "react/learn/lifecycle-of-reactive-effects.md"
+        ]
+    },
+    {
+        "id": 74,
+        "question": "How can event-specific logic be separated from Effect logic?",
+        "expected_answer": "Keep interaction-specific work in event handlers and use Effects for synchronization caused by rendering or reactive value changes.",
+        "expected_source": [
+            "react/learn/separating-events-from-effects.md"
+        ]
+    },
+    {
+        "id": 75,
+        "question": "How can I remove unnecessary useEffect dependencies?",
+        "expected_answer": "Restructure the Effect and surrounding code so dependencies reflect the reactive values it actually uses.",
+        "expected_source": [
+            "react/learn/removing-effect-dependencies.md"
+        ]
+    },
+    {
+        "id": 76,
+        "question": "How can I calculate derived data without another Effect?",
+        "expected_answer": "Calculate values from existing props or state during rendering instead of storing redundant state and synchronizing it with an Effect.",
+        "expected_source": [
+            "react/learn/you-might-not-need-an-effect.md"
+        ]
+    },
+    {
+        "id": 77,
+        "question": "How can I update an array in state without mutating it?",
+        "expected_answer": "Create a new array using operations such as map, filter, or spread syntax, then pass it to the setter.",
+        "expected_source": [
+            "react/learn/updating-arrays-in-state.md"
+        ]
+    },
+    {
+        "id": 78,
+        "question": "How should I update a nested object in state?",
+        "expected_answer": "Create new copies of objects along the changed path rather than mutating existing state.",
+        "expected_source": [
+            "react/learn/updating-objects-in-state.md"
+        ]
+    },
+    {
+        "id": 79,
+        "question": "How do JavaScript expressions work inside JSX?",
+        "expected_answer": "Use curly braces in JSX to embed JavaScript expressions such as variables, function calls, and calculations.",
+        "expected_source": [
+            "react/learn/javascript-in-jsx-with-curly-braces.md"
+        ]
+    },
+    {
+        "id": 80,
+        "question": "How do I write markup in a React component?",
+        "expected_answer": "React components can return JSX, a syntax extension for describing UI with markup-like elements inside JavaScript.",
+        "expected_source": [
+            "react/learn/writing-markup-with-jsx.md"
+        ]
+    },
+    {
+        "id": 81,
+        "question": "How do I export a reusable component from a separate file?",
+        "expected_answer": "Define a component in a JavaScript module and export it so another module can import and use it in JSX.",
+        "expected_source": [
+            "react/learn/importing-and-exporting-components.md"
+        ]
+    },
+    {
+        "id": 82,
+        "question": "How can I break a UI into React components?",
+        "expected_answer": "Identify pieces in the visual hierarchy and organize reusable UI pieces into a component tree.",
+        "expected_source": [
+            "react/learn/thinking-in-react.md"
+        ]
+    },
+    {
+        "id": 83,
+        "question": "What happens during React's render and commit phases?",
+        "expected_answer": "Rendering calculates what the UI should look like, and committing applies necessary changes to the DOM.",
+        "expected_source": [
+            "react/learn/render-and-commit.md"
+        ]
+    },
+    {
+        "id": 84,
+        "question": "How does React represent the UI as a tree?",
+        "expected_answer": "React builds a tree of components and elements describing the structure of the rendered interface.",
+        "expected_source": [
+            "react/learn/understanding-your-ui-as-a-tree.md"
+        ]
+    },
+    {
+        "id": 85,
+        "question": "How do I handle a text input using React state?",
+        "expected_answer": "Store the input value in state and update it in an onChange handler to make the input controlled.",
+        "expected_source": [
+            "react/learn/reacting-to-input-with-state.md"
+        ]
+    },
+    {
+        "id": 86,
+        "question": "How can I reference a DOM node without causing a re-render?",
+        "expected_answer": "Create a ref with useRef, attach it to the element, and access the DOM node through ref.current.",
+        "expected_source": [
+            "react/learn/manipulating-the-dom-with-refs.md"
+        ]
+    },
+    {
+        "id": 87,
+        "question": "What is the difference between a ref value and state?",
+        "expected_answer": "Updating state triggers a re-render, while changing ref.current does not; refs hold values not needed for rendering.",
+        "expected_source": [
+            "react/learn/referencing-values-with-refs.md"
+        ]
+    },
+    {
+        "id": 88,
+        "question": "How do I get the pending status of a parent form?",
+        "expected_answer": "useFormStatus provides status information about the parent form and must be called from a component rendered inside that form.",
+        "expected_source": [
+            "react/reference/react-dom/hooks/useFormStatus.md"
+        ]
+    },
+    {
+        "id": 89,
+        "question": "How can I handle a form submission with the React form action prop?",
+        "expected_answer": "The React form component supports an action prop that can be a URL or a function to handle submission.",
+        "expected_source": [
+            "react/reference/react-dom/components/form.md"
+        ]
+    },
+    {
+        "id": 90,
+        "question": "How do I make an input controlled by React?",
+        "expected_answer": "Pass value or checked and update it in an onChange handler to keep the input controlled by React state.",
+        "expected_source": [
+            "react/reference/react-dom/components/input.md"
+        ]
+    },
+    {
+        "id": 91,
+        "question": "How can I create a controlled select dropdown?",
+        "expected_answer": "Pass the selected value through the select value prop and update it in the onChange handler.",
+        "expected_source": [
+            "react/reference/react-dom/components/select.md"
+        ]
+    },
+    {
+        "id": 92,
+        "question": "How do I create a controlled textarea?",
+        "expected_answer": "Pass text through the textarea value prop and update the corresponding state in its onChange handler.",
+        "expected_source": [
+            "react/reference/react-dom/components/textarea.md"
+        ]
+    },
+    {
+        "id": 93,
+        "question": "What does useActionState return?",
+        "expected_answer": "useActionState returns the current state, a dispatch function, and a pending indicator while managing an action's result.",
+        "expected_source": [
+            "react/reference/react/useActionState.md"
+        ]
+    },
+    {
+        "id": 94,
+        "question": "What does useOptimistic do?",
+        "expected_answer": "useOptimistic lets a component show an optimistic state while an action is in progress.",
+        "expected_source": [
+            "react/reference/react/useOptimistic.md"
+        ]
+    },
+    {
+        "id": 95,
+        "question": "What does the use client directive do?",
+        "expected_answer": "The use client directive marks a module and its transitive dependencies as client code in environments supporting React Server Components.",
+        "expected_source": [
+            "react/reference/rsc/use-client.md"
+        ]
+    },
+    {
+        "id": 96,
+        "question": "What is the use server directive for?",
+        "expected_answer": "The use server directive marks server functions that can be called from client code in a React Server Components environment.",
+        "expected_source": [
+            "react/reference/rsc/use-server.md"
+        ]
+    },
+    {
+        "id": 97,
+        "question": "How can React DevTools help inspect a component?",
+        "expected_answer": "React Developer Tools lets you inspect the component tree and examine props, state, and performance information.",
+        "expected_source": [
+            "react/learn/react-developer-tools.md"
+        ]
+    },
+    {
+        "id": 98,
+        "question": "Does the React documentation describe a built-in Hook named useMagicState?",
+        "expected_answer": "I couldn't find the answer in the provided documentation.",
+        "expected_source": []
+    },
+    {
+        "id": 99,
+        "question": "Does React provide a built-in Hook named useDatabaseSync for automatic database synchronization?",
+        "expected_answer": "I couldn't find the answer in the provided documentation.",
+        "expected_source": []
+    },
+    {
+        "id": 100,
+        "question": "What does the React use API do?",
+        "expected_answer": "The use API can read a resource such as a Promise or context during rendering; when reading a Promise, the component can suspend while it resolves.",
+        "expected_source": [
+            "react/reference/react/use.md"
+        ]
     }
 ]
