@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from collections import defaultdict
 
+from sklearn import metrics
+
 from rag.embeddings import create_query_embedding
 from rag.query_intent import detect_query_intent
 from rag.reranker import rerank_results
@@ -314,6 +316,7 @@ def print_question_analysis(results):
         print(f"Recall@1: {recall_values[1]:.2f}")
         print(f"Recall@3: {recall_values[3]:.2f}")
         print(f"Recall@5: {recall_values[5]:.2f}")
+        
         print(f"Reciprocal Rank: {reciprocal_rank:.4f}")
 
     print("\n" + "=" * 75)
@@ -368,6 +371,9 @@ def main():
     print(f"Recall@1: {metrics['recall_at_1'] * 100:.2f}%")
     print(f"Recall@3: {metrics['recall_at_3'] * 100:.2f}%")
     print(f"Recall@5: {metrics['recall_at_5'] * 100:.2f}%")
+    print(f"Precision@1: {metrics['precision_at_1'] * 100:.2f}%")
+    print(f"Precision@3: {metrics['precision_at_3'] * 100:.2f}%")
+    print(f"Precision@5: {metrics['precision_at_5'] * 100:.2f}%")
 
     print(f"MRR: {metrics['mrr']:.4f}")
     print("=" * 55)
