@@ -9,6 +9,7 @@ from rag.query_intent import detect_query_intent
 from rag.reranker import rerank_results
 from services.qdrant_service import search_combined_chunks
 from rich import print
+from evaluation.utils import calculate_precision_at_k
 
 
 DATASET_PATH = Path("evaluation/dataset.json")
@@ -187,6 +188,7 @@ def calculate_metrics(results):
 
     accuracy_hits = 0
     recall_totals = {1: 0.0, 3: 0.0, 5: 0.0}
+    precision_totals = {1: 0.0, 3: 0.0, 5: 0.0}
     reciprocal_ranks = []
 
     for result in supported:
@@ -203,6 +205,13 @@ def calculate_metrics(results):
             relevant_found = len(expected.intersection(top_k_sources))
 
             recall_totals[k] += relevant_found / len(expected)
+
+        for k in [1, 3, 5]:
+            precision_totals[k] += calculate_precision_at_k(
+                retrieved,
+                expected,
+                k
+            )
 
         # MRR: reciprocal rank of first relevant source
         first_relevant_rank = None
@@ -231,6 +240,9 @@ def calculate_metrics(results):
         "recall_at_3": recall_totals[3] / total_supported,
         "recall_at_5": recall_totals[5] / total_supported,
         "mrr": sum(reciprocal_ranks) / total_supported,
+        "precision_at_1": precision_totals[1] / total_supported,
+        "precision_at_3": precision_totals[3] / total_supported,
+        "precision_at_5": precision_totals[5] / total_supported,
     }
 
 
