@@ -8,12 +8,13 @@ from rag.embeddings import create_query_embedding
 from rag.query_intent import detect_query_intent
 from rag.reranker import rerank_results
 from services.qdrant_service import search_combined_chunks
+from rich import print
 
 
 DATASET_PATH = Path("evaluation/dataset.json")
 TOP_K = 5
 
-
+FAILED_ID =[]
 def normalize_source(path):
     """Normalize documentation paths for consistent comparison."""
     if not path:
@@ -36,7 +37,7 @@ def load_dataset():
     if not isinstance(dataset, list):
         raise ValueError("Dataset must be a JSON list.")
 
-    if len(dataset) != 30:
+    if len(dataset) != 100:
         raise ValueError(
             f"Expected exactly 30 test cases, found {len(dataset)}."
         )
@@ -101,7 +102,7 @@ def evaluate_question(item):
     )
 
         # Diagnostic output for failed test cases only
-    if item["id"] in [10, 12]:
+    if item["id"] in [10, 12,35, 49, 75, 82, 85]:
         print("\n" + "=" * 60)
         print(f"RETRIEVAL DIAGNOSTIC — ID {item['id']}")
         print("=" * 60)
@@ -235,14 +236,18 @@ def calculate_metrics(results):
 
 
 def print_question_analysis(results):
+
     print("\n" + "=" * 75)
     print("INDIVIDUAL QUESTION ANALYSIS")
     print("=" * 75)
+
+    
 
     for result in results:
         question_id = result["id"]
 
         if not result["supported"]:
+            
             print(f"\nID: {question_id} | UNSUPPORTED")
             print("Question:", result["question"])
             continue
@@ -281,6 +286,7 @@ def print_question_analysis(results):
         elif first_relevant_rank is not None:
             status = "PARTIAL"
         else:
+            FAILED_ID.append(question_id)            
             status = "FAILED"
 
         print(f"\nID: {question_id} | {status}")
@@ -357,4 +363,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    print(f"[red] FAILED IDs: {FAILED_ID} [/red]")
     
