@@ -1,0 +1,16 @@
+{
+    "total_questions": 100,
+    "evaluated_questions": 100,
+    "input_tokens": {
+        "total": 194410,
+        "average": 1944.1
+    },
+    "output_tokens": {
+        "total": 20953,
+        "average": 209.53
+    },
+    "total_tokens": {
+        "total": 215363,
+        "average": 2153.63
+    }
+}

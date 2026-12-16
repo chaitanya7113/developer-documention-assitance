@@ -1,0 +1,2390 @@
+[
+    {
+        "id": 1,
+        "question": "What is useEffect in React?",
+        "intent": "explanation",
+        "candidate_count": 31,
+        "reranked_count": 10,
+        "answer_length": 926,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.952,
+            "embedding": 105.484,
+            "retrieval": 227.955,
+            "reranking": 3565.549,
+            "context_building": 3.258,
+            "llm_generation": 5449.709,
+            "citation_building": 0.119
+        },
+        "measured_stage_total_ms": 9353.026,
+        "token_usage": {
+            "input_tokens": 1790,
+            "output_tokens": 213,
+            "total_tokens": 2003
+        }
+    },
+    {
+        "id": 2,
+        "question": "How does useEffect cleanup work?",
+        "intent": "explanation",
+        "candidate_count": 30,
+        "reranked_count": 10,
+        "answer_length": 1317,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.435,
+            "embedding": 16.525,
+            "retrieval": 125.143,
+            "reranking": 2734.686,
+            "context_building": 2.395,
+            "llm_generation": 5556.718,
+            "citation_building": 0.117
+        },
+        "measured_stage_total_ms": 8436.019,
+        "token_usage": {
+            "input_tokens": 3016,
+            "output_tokens": 284,
+            "total_tokens": 3300
+        }
+    },
+    {
+        "id": 3,
+        "question": "How do I use an undocumented React feature?",
+        "intent": "code_example",
+        "candidate_count": 37,
+        "reranked_count": 0,
+        "answer_length": 57,
+        "citation_count": 0,
+        "latency_ms": {
+            "intent_detection": 0.35,
+            "embedding": 13.768,
+            "retrieval": 121.534,
+            "reranking": 2515.083
+        },
+        "measured_stage_total_ms": 2650.735,
+        "token_usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "total_tokens": 0
+        }
+    },
+    {
+        "id": 4,
+        "question": "How do I initialize state using useState?",
+        "intent": "explanation",
+        "candidate_count": 29,
+        "reranked_count": 10,
+        "answer_length": 1009,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.061,
+            "embedding": 14.833,
+            "retrieval": 117.188,
+            "reranking": 2575.832,
+            "context_building": 2.425,
+            "llm_generation": 4967.975,
+            "citation_building": 0.201
+        },
+        "measured_stage_total_ms": 7678.515,
+        "token_usage": {
+            "input_tokens": 2730,
+            "output_tokens": 236,
+            "total_tokens": 2966
+        }
+    },
+    {
+        "id": 5,
+        "question": "How can I update state based on its previous value?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1143,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.068,
+            "embedding": 13.693,
+            "retrieval": 42.251,
+            "reranking": 1850.222,
+            "context_building": 2.736,
+            "llm_generation": 3891.468,
+            "citation_building": 0.226
+        },
+        "measured_stage_total_ms": 5800.664,
+        "token_usage": {
+            "input_tokens": 2207,
+            "output_tokens": 254,
+            "total_tokens": 2461
+        }
+    },
+    {
+        "id": 6,
+        "question": "Why does a state variable not update immediately after calling its setter?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 8,
+        "answer_length": 873,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.062,
+            "embedding": 36.204,
+            "retrieval": 51.454,
+            "reranking": 1412.393,
+            "context_building": 1.864,
+            "llm_generation": 3709.784,
+            "citation_building": 0.127
+        },
+        "measured_stage_total_ms": 5211.888,
+        "token_usage": {
+            "input_tokens": 1982,
+            "output_tokens": 187,
+            "total_tokens": 2169
+        }
+    },
+    {
+        "id": 7,
+        "question": "How do I update an object stored in React state?",
+        "intent": "code_example",
+        "candidate_count": 30,
+        "reranked_count": 10,
+        "answer_length": 928,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.08,
+            "embedding": 14.601,
+            "retrieval": 83.457,
+            "reranking": 2764.302,
+            "context_building": 1.726,
+            "llm_generation": 4024.163,
+            "citation_building": 0.291
+        },
+        "measured_stage_total_ms": 6888.62,
+        "token_usage": {
+            "input_tokens": 2210,
+            "output_tokens": 222,
+            "total_tokens": 2432
+        }
+    },
+    {
+        "id": 8,
+        "question": "How do I add an item to an array stored in React state?",
+        "intent": "code_example",
+        "candidate_count": 25,
+        "reranked_count": 10,
+        "answer_length": 1204,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.066,
+            "embedding": 28.417,
+            "retrieval": 164.234,
+            "reranking": 3784.683,
+            "context_building": 13.547,
+            "llm_generation": 4832.453,
+            "citation_building": 0.564
+        },
+        "measured_stage_total_ms": 8823.964,
+        "token_usage": {
+            "input_tokens": 3214,
+            "output_tokens": 301,
+            "total_tokens": 3515
+        }
+    },
+    {
+        "id": 9,
+        "question": "What are props in React?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 624,
+        "citation_count": 9,
+        "latency_ms": {
+            "intent_detection": 0.355,
+            "embedding": 179.939,
+            "retrieval": 152.975,
+            "reranking": 2159.877,
+            "context_building": 17.93,
+            "llm_generation": 2807.433,
+            "citation_building": 0.726
+        },
+        "measured_stage_total_ms": 5319.235,
+        "token_usage": {
+            "input_tokens": 1964,
+            "output_tokens": 125,
+            "total_tokens": 2089
+        }
+    },
+    {
+        "id": 10,
+        "question": "In React, how can I pass a function from a parent component to a child component through props? Explain how the child component receives the function, how it can invoke that function, and demonstrate the process with a practical example using an event handler such as onClick.",
+        "intent": "both",
+        "candidate_count": 38,
+        "reranked_count": 10,
+        "answer_length": 1642,
+        "citation_count": 8,
+        "latency_ms": {
+            "intent_detection": 0.038,
+            "embedding": 21.244,
+            "retrieval": 156.714,
+            "reranking": 3031.94,
+            "context_building": 4.361,
+            "llm_generation": 6001.407,
+            "citation_building": 1.513
+        },
+        "measured_stage_total_ms": 9217.217,
+        "token_usage": {
+            "input_tokens": 2892,
+            "output_tokens": 377,
+            "total_tokens": 3269
+        }
+    },
+    {
+        "id": 11,
+        "question": "How do I handle click events in React?",
+        "intent": "code_example",
+        "candidate_count": 23,
+        "reranked_count": 10,
+        "answer_length": 747,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.171,
+            "embedding": 14.913,
+            "retrieval": 77.215,
+            "reranking": 1900.96,
+            "context_building": 2.63,
+            "llm_generation": 4422.547,
+            "citation_building": 0.347
+        },
+        "measured_stage_total_ms": 6418.783,
+        "token_usage": {
+            "input_tokens": 1833,
+            "output_tokens": 173,
+            "total_tokens": 2006
+        }
+    },
+    {
+        "id": 12,
+        "question": "In React, how can I prevent a form from performing its default browser submission behavior, such as reloading the page when the user submits it? Explain how to use the preventDefault() method inside the form's onSubmit event handler and provide a practical code example.",
+        "intent": "both",
+        "candidate_count": 41,
+        "reranked_count": 7,
+        "answer_length": 1305,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.049,
+            "embedding": 20.97,
+            "retrieval": 205.228,
+            "reranking": 3465.1,
+            "context_building": 2.815,
+            "llm_generation": 4729.884,
+            "citation_building": 0.582
+        },
+        "measured_stage_total_ms": 8424.628,
+        "token_usage": {
+            "input_tokens": 2479,
+            "output_tokens": 295,
+            "total_tokens": 2774
+        }
+    },
+    {
+        "id": 13,
+        "question": "How does conditional rendering work in React?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1799,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.064,
+            "embedding": 13.978,
+            "retrieval": 54.388,
+            "reranking": 1433.907,
+            "context_building": 3.229,
+            "llm_generation": 5903.962,
+            "citation_building": 0.163
+        },
+        "measured_stage_total_ms": 7409.691,
+        "token_usage": {
+            "input_tokens": 2580,
+            "output_tokens": 440,
+            "total_tokens": 3020
+        }
+    },
+    {
+        "id": 14,
+        "question": "Why does React require keys when rendering lists?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 1074,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.058,
+            "embedding": 12.997,
+            "retrieval": 30.696,
+            "reranking": 1672.491,
+            "context_building": 2.169,
+            "llm_generation": 4036.54,
+            "citation_building": 0.257
+        },
+        "measured_stage_total_ms": 5755.208,
+        "token_usage": {
+            "input_tokens": 2620,
+            "output_tokens": 213,
+            "total_tokens": 2833
+        }
+    },
+    {
+        "id": 15,
+        "question": "What is useRef in React?",
+        "intent": "explanation",
+        "candidate_count": 29,
+        "reranked_count": 10,
+        "answer_length": 706,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.083,
+            "embedding": 14.449,
+            "retrieval": 72.012,
+            "reranking": 2396.507,
+            "context_building": 1.132,
+            "llm_generation": 3566.314,
+            "citation_building": 0.833
+        },
+        "measured_stage_total_ms": 6051.33,
+        "token_usage": {
+            "input_tokens": 1956,
+            "output_tokens": 173,
+            "total_tokens": 2129
+        }
+    },
+    {
+        "id": 16,
+        "question": "How can I access a DOM element using useRef?",
+        "intent": "explanation",
+        "candidate_count": 27,
+        "reranked_count": 9,
+        "answer_length": 1032,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.058,
+            "embedding": 14.758,
+            "retrieval": 101.804,
+            "reranking": 2517.146,
+            "context_building": 1.63,
+            "llm_generation": 5519.753,
+            "citation_building": 0.093
+        },
+        "measured_stage_total_ms": 8155.242,
+        "token_usage": {
+            "input_tokens": 3025,
+            "output_tokens": 273,
+            "total_tokens": 3298
+        }
+    },
+    {
+        "id": 17,
+        "question": "What is the difference between useState and useRef?",
+        "intent": "explanation",
+        "candidate_count": 46,
+        "reranked_count": 10,
+        "answer_length": 1613,
+        "citation_count": 8,
+        "latency_ms": {
+            "intent_detection": 0.06,
+            "embedding": 13.889,
+            "retrieval": 99.952,
+            "reranking": 3590.396,
+            "context_building": 1.882,
+            "llm_generation": 7185.376,
+            "citation_building": 0.215
+        },
+        "measured_stage_total_ms": 10891.77,
+        "token_usage": {
+            "input_tokens": 1817,
+            "output_tokens": 405,
+            "total_tokens": 2222
+        }
+    },
+    {
+        "id": 18,
+        "question": "What does useContext do in React?",
+        "intent": "explanation",
+        "candidate_count": 33,
+        "reranked_count": 10,
+        "answer_length": 741,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.089,
+            "embedding": 13.074,
+            "retrieval": 75.068,
+            "reranking": 2966.625,
+            "context_building": 2.861,
+            "llm_generation": 4010.354,
+            "citation_building": 0.702
+        },
+        "measured_stage_total_ms": 7068.773,
+        "token_usage": {
+            "input_tokens": 1987,
+            "output_tokens": 160,
+            "total_tokens": 2147
+        }
+    },
+    {
+        "id": 19,
+        "question": "How can I share data between deeply nested React components using context?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 2,
+        "answer_length": 983,
+        "citation_count": 1,
+        "latency_ms": {
+            "intent_detection": 0.081,
+            "embedding": 12.66,
+            "retrieval": 49.186,
+            "reranking": 1654.186,
+            "context_building": 1.03,
+            "llm_generation": 4495.513,
+            "citation_building": 0.062
+        },
+        "measured_stage_total_ms": 6212.718,
+        "token_usage": {
+            "input_tokens": 765,
+            "output_tokens": 220,
+            "total_tokens": 985
+        }
+    },
+    {
+        "id": 20,
+        "question": "What is useReducer used for in React?",
+        "intent": "explanation",
+        "candidate_count": 32,
+        "reranked_count": 10,
+        "answer_length": 754,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.048,
+            "embedding": 13.53,
+            "retrieval": 93.278,
+            "reranking": 2803.974,
+            "context_building": 2.843,
+            "llm_generation": 4124.262,
+            "citation_building": 0.148
+        },
+        "measured_stage_total_ms": 7038.083,
+        "token_usage": {
+            "input_tokens": 2559,
+            "output_tokens": 150,
+            "total_tokens": 2709
+        }
+    },
+    {
+        "id": 21,
+        "question": "What is the purpose of the dispatch function in useReducer?",
+        "intent": "explanation",
+        "candidate_count": 31,
+        "reranked_count": 10,
+        "answer_length": 678,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.074,
+            "embedding": 12.288,
+            "retrieval": 69.84,
+            "reranking": 2614.664,
+            "context_building": 2.769,
+            "llm_generation": 2972.333,
+            "citation_building": 0.225
+        },
+        "measured_stage_total_ms": 5672.193,
+        "token_usage": {
+            "input_tokens": 2523,
+            "output_tokens": 151,
+            "total_tokens": 2674
+        }
+    },
+    {
+        "id": 22,
+        "question": "What is useMemo in React?",
+        "intent": "explanation",
+        "candidate_count": 36,
+        "reranked_count": 10,
+        "answer_length": 754,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.067,
+            "embedding": 11.425,
+            "retrieval": 77.977,
+            "reranking": 2728.604,
+            "context_building": 2.444,
+            "llm_generation": 2995.853,
+            "citation_building": 0.549
+        },
+        "measured_stage_total_ms": 5816.919,
+        "token_usage": {
+            "input_tokens": 2481,
+            "output_tokens": 170,
+            "total_tokens": 2651
+        }
+    },
+    {
+        "id": 23,
+        "question": "What is useCallback in React?",
+        "intent": "explanation",
+        "candidate_count": 37,
+        "reranked_count": 10,
+        "answer_length": 617,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.049,
+            "embedding": 10.363,
+            "retrieval": 68.183,
+            "reranking": 2919.838,
+            "context_building": 2.504,
+            "llm_generation": 2699.471,
+            "citation_building": 0.491
+        },
+        "measured_stage_total_ms": 5700.899,
+        "token_usage": {
+            "input_tokens": 2619,
+            "output_tokens": 127,
+            "total_tokens": 2746
+        }
+    },
+    {
+        "id": 24,
+        "question": "When does a useEffect run if no dependency array is provided?",
+        "intent": "explanation",
+        "candidate_count": 29,
+        "reranked_count": 10,
+        "answer_length": 427,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.918,
+            "embedding": 183.552,
+            "retrieval": 287.352,
+            "reranking": 3762.056,
+            "context_building": 17.797,
+            "llm_generation": 2283.227,
+            "citation_building": 0.528
+        },
+        "measured_stage_total_ms": 6535.43,
+        "token_usage": {
+            "input_tokens": 3260,
+            "output_tokens": 90,
+            "total_tokens": 3350
+        }
+    },
+    {
+        "id": 25,
+        "question": "What happens when an empty dependency array is passed to useEffect?",
+        "intent": "explanation",
+        "candidate_count": 28,
+        "reranked_count": 8,
+        "answer_length": 568,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.271,
+            "embedding": 95.278,
+            "retrieval": 166.202,
+            "reranking": 2578.161,
+            "context_building": 3.0,
+            "llm_generation": 2544.253,
+            "citation_building": 0.225
+        },
+        "measured_stage_total_ms": 5387.39,
+        "token_usage": {
+            "input_tokens": 3138,
+            "output_tokens": 127,
+            "total_tokens": 3265
+        }
+    },
+    {
+        "id": 26,
+        "question": "Why should I specify dependencies in useEffect?",
+        "intent": "explanation",
+        "candidate_count": 28,
+        "reranked_count": 10,
+        "answer_length": 1311,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.496,
+            "embedding": 13.769,
+            "retrieval": 93.548,
+            "reranking": 2613.773,
+            "context_building": 3.852,
+            "llm_generation": 4321.671,
+            "citation_building": 0.142
+        },
+        "measured_stage_total_ms": 7047.251,
+        "token_usage": {
+            "input_tokens": 3327,
+            "output_tokens": 273,
+            "total_tokens": 3600
+        }
+    },
+    {
+        "id": 27,
+        "question": "Why does React run an extra Effect setup and cleanup cycle in Strict Mode?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 595,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.086,
+            "embedding": 14.597,
+            "retrieval": 47.776,
+            "reranking": 1704.299,
+            "context_building": 2.935,
+            "llm_generation": 2700.178,
+            "citation_building": 0.262
+        },
+        "measured_stage_total_ms": 4470.133,
+        "token_usage": {
+            "input_tokens": 2789,
+            "output_tokens": 109,
+            "total_tokens": 2898
+        }
+    },
+    {
+        "id": 28,
+        "question": "What is a custom Hook in React?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 774,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.108,
+            "embedding": 12.563,
+            "retrieval": 32.549,
+            "reranking": 1786.072,
+            "context_building": 3.452,
+            "llm_generation": 3000.139,
+            "citation_building": 0.451
+        },
+        "measured_stage_total_ms": 4835.334,
+        "token_usage": {
+            "input_tokens": 2307,
+            "output_tokens": 156,
+            "total_tokens": 2463
+        }
+    },
+    {
+        "id": 29,
+        "question": "How can I share state between two React components?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 655,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.079,
+            "embedding": 13.59,
+            "retrieval": 26.963,
+            "reranking": 1659.791,
+            "context_building": 1.83,
+            "llm_generation": 2689.54,
+            "citation_building": 0.35
+        },
+        "measured_stage_total_ms": 4392.143,
+        "token_usage": {
+            "input_tokens": 1859,
+            "output_tokens": 126,
+            "total_tokens": 1985
+        }
+    },
+    {
+        "id": 30,
+        "question": "How can I avoid using useEffect for values calculated from existing props or state?",
+        "intent": "explanation",
+        "candidate_count": 29,
+        "reranked_count": 7,
+        "answer_length": 892,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.09,
+            "embedding": 14.245,
+            "retrieval": 98.949,
+            "reranking": 2590.763,
+            "context_building": 2.248,
+            "llm_generation": 3425.641,
+            "citation_building": 0.29
+        },
+        "measured_stage_total_ms": 6132.226,
+        "token_usage": {
+            "input_tokens": 2684,
+            "output_tokens": 199,
+            "total_tokens": 2883
+        }
+    },
+    {
+        "id": 31,
+        "question": "What is the purpose of useLayoutEffect in React?",
+        "intent": "explanation",
+        "candidate_count": 30,
+        "reranked_count": 10,
+        "answer_length": 795,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.047,
+            "embedding": 11.582,
+            "retrieval": 89.448,
+            "reranking": 2548.427,
+            "context_building": 1.77,
+            "llm_generation": 3277.936,
+            "citation_building": 0.212
+        },
+        "measured_stage_total_ms": 5929.422,
+        "token_usage": {
+            "input_tokens": 2151,
+            "output_tokens": 156,
+            "total_tokens": 2307
+        }
+    },
+    {
+        "id": 32,
+        "question": "How is useInsertionEffect different from useEffect?",
+        "intent": "explanation",
+        "candidate_count": 34,
+        "reranked_count": 10,
+        "answer_length": 1125,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.065,
+            "embedding": 12.61,
+            "retrieval": 119.013,
+            "reranking": 2839.728,
+            "context_building": 0.658,
+            "llm_generation": 3904.882,
+            "citation_building": 0.109
+        },
+        "measured_stage_total_ms": 6877.065,
+        "token_usage": {
+            "input_tokens": 1241,
+            "output_tokens": 243,
+            "total_tokens": 1484
+        }
+    },
+    {
+        "id": 33,
+        "question": "How can I memoize a calculation between React renders?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1176,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.076,
+            "embedding": 12.384,
+            "retrieval": 32.009,
+            "reranking": 1797.981,
+            "context_building": 2.067,
+            "llm_generation": 4183.484,
+            "citation_building": 0.221
+        },
+        "measured_stage_total_ms": 6028.222,
+        "token_usage": {
+            "input_tokens": 2907,
+            "output_tokens": 278,
+            "total_tokens": 3185
+        }
+    },
+    {
+        "id": 34,
+        "question": "How can I cache a callback function between renders?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 794,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.062,
+            "embedding": 12.502,
+            "retrieval": 41.272,
+            "reranking": 1984.228,
+            "context_building": 2.115,
+            "llm_generation": 3306.665,
+            "citation_building": 0.174
+        },
+        "measured_stage_total_ms": 5347.018,
+        "token_usage": {
+            "input_tokens": 3149,
+            "output_tokens": 191,
+            "total_tokens": 3340
+        }
+    },
+    {
+        "id": 35,
+        "question": "How can I mark a state update as non-urgent?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 0,
+        "answer_length": 57,
+        "citation_count": 0,
+        "latency_ms": {
+            "intent_detection": 0.114,
+            "embedding": 12.048,
+            "retrieval": 42.922,
+            "reranking": 1738.214
+        },
+        "measured_stage_total_ms": 1793.298,
+        "token_usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "total_tokens": 0
+        }
+    },
+    {
+        "id": 36,
+        "question": "What does useDeferredValue do?",
+        "intent": "explanation",
+        "candidate_count": 27,
+        "reranked_count": 10,
+        "answer_length": 1173,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.059,
+            "embedding": 15.231,
+            "retrieval": 80.777,
+            "reranking": 2493.412,
+            "context_building": 2.127,
+            "llm_generation": 4067.467,
+            "citation_building": 0.129
+        },
+        "measured_stage_total_ms": 6659.202,
+        "token_usage": {
+            "input_tokens": 2326,
+            "output_tokens": 256,
+            "total_tokens": 2582
+        }
+    },
+    {
+        "id": 37,
+        "question": "How can a component read a context value?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 954,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.046,
+            "embedding": 11.586,
+            "retrieval": 20.969,
+            "reranking": 1569.299,
+            "context_building": 1.265,
+            "llm_generation": 3694.096,
+            "citation_building": 0.215
+        },
+        "measured_stage_total_ms": 5297.476,
+        "token_usage": {
+            "input_tokens": 1642,
+            "output_tokens": 214,
+            "total_tokens": 1856
+        }
+    },
+    {
+        "id": 38,
+        "question": "How do I create context to share a value across components?",
+        "intent": "code_example",
+        "candidate_count": 25,
+        "reranked_count": 10,
+        "answer_length": 1108,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.114,
+            "embedding": 13.497,
+            "retrieval": 51.88,
+            "reranking": 2017.474,
+            "context_building": 0.971,
+            "llm_generation": 3981.093,
+            "citation_building": 0.17
+        },
+        "measured_stage_total_ms": 6065.199,
+        "token_usage": {
+            "input_tokens": 2359,
+            "output_tokens": 252,
+            "total_tokens": 2611
+        }
+    },
+    {
+        "id": 39,
+        "question": "What is the useId Hook used for?",
+        "intent": "explanation",
+        "candidate_count": 29,
+        "reranked_count": 10,
+        "answer_length": 227,
+        "citation_count": 8,
+        "latency_ms": {
+            "intent_detection": 0.046,
+            "embedding": 11.288,
+            "retrieval": 43.018,
+            "reranking": 2573.721,
+            "context_building": 1.12,
+            "llm_generation": 1509.022,
+            "citation_building": 0.297
+        },
+        "measured_stage_total_ms": 4138.512,
+        "token_usage": {
+            "input_tokens": 1234,
+            "output_tokens": 43,
+            "total_tokens": 1277
+        }
+    },
+    {
+        "id": 40,
+        "question": "How can a component expose a custom handle through a ref?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1284,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.078,
+            "embedding": 34.203,
+            "retrieval": 26.716,
+            "reranking": 1654.978,
+            "context_building": 1.112,
+            "llm_generation": 5043.215,
+            "citation_building": 0.227
+        },
+        "measured_stage_total_ms": 6760.529,
+        "token_usage": {
+            "input_tokens": 2868,
+            "output_tokens": 305,
+            "total_tokens": 3173
+        }
+    },
+    {
+        "id": 41,
+        "question": "What does useSyncExternalStore do?",
+        "intent": "explanation",
+        "candidate_count": 26,
+        "reranked_count": 10,
+        "answer_length": 903,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.083,
+            "embedding": 12.911,
+            "retrieval": 42.254,
+            "reranking": 2208.221,
+            "context_building": 2.748,
+            "llm_generation": 4005.778,
+            "citation_building": 0.259
+        },
+        "measured_stage_total_ms": 6272.254,
+        "token_usage": {
+            "input_tokens": 3102,
+            "output_tokens": 200,
+            "total_tokens": 3302
+        }
+    },
+    {
+        "id": 42,
+        "question": "How can a custom Hook show a debug label in React DevTools?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 8,
+        "answer_length": 825,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.077,
+            "embedding": 12.474,
+            "retrieval": 62.664,
+            "reranking": 1601.702,
+            "context_building": 1.231,
+            "llm_generation": 5144.06,
+            "citation_building": 0.166
+        },
+        "measured_stage_total_ms": 6822.374,
+        "token_usage": {
+            "input_tokens": 1825,
+            "output_tokens": 203,
+            "total_tokens": 2028
+        }
+    },
+    {
+        "id": 43,
+        "question": "What is the lazy function used for?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 464,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.061,
+            "embedding": 24.417,
+            "retrieval": 32.648,
+            "reranking": 1772.986,
+            "context_building": 0.348,
+            "llm_generation": 2197.191,
+            "citation_building": 0.175
+        },
+        "measured_stage_total_ms": 4027.826,
+        "token_usage": {
+            "input_tokens": 494,
+            "output_tokens": 98,
+            "total_tokens": 592
+        }
+    },
+    {
+        "id": 44,
+        "question": "How does Suspense display a fallback?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 501,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.086,
+            "embedding": 24.765,
+            "retrieval": 19.852,
+            "reranking": 1676.988,
+            "context_building": 2.722,
+            "llm_generation": 2670.188,
+            "citation_building": 0.369
+        },
+        "measured_stage_total_ms": 4394.97,
+        "token_usage": {
+            "input_tokens": 2796,
+            "output_tokens": 113,
+            "total_tokens": 2909
+        }
+    },
+    {
+        "id": 45,
+        "question": "What does React.memo do?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 706,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.063,
+            "embedding": 15.334,
+            "retrieval": 35.238,
+            "reranking": 1633.779,
+            "context_building": 1.245,
+            "llm_generation": 2528.319,
+            "citation_building": 12.454
+        },
+        "measured_stage_total_ms": 4226.432,
+        "token_usage": {
+            "input_tokens": 1741,
+            "output_tokens": 143,
+            "total_tokens": 1884
+        }
+    },
+    {
+        "id": 46,
+        "question": "How can I render children into a different DOM node?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 618,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.12,
+            "embedding": 13.671,
+            "retrieval": 56.389,
+            "reranking": 1574.036,
+            "context_building": 1.182,
+            "llm_generation": 2673.121,
+            "citation_building": 0.234
+        },
+        "measured_stage_total_ms": 4318.753,
+        "token_usage": {
+            "input_tokens": 1097,
+            "output_tokens": 148,
+            "total_tokens": 1245
+        }
+    },
+    {
+        "id": 47,
+        "question": "What does flushSync do?",
+        "intent": "explanation",
+        "candidate_count": 25,
+        "reranked_count": 8,
+        "answer_length": 489,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.067,
+            "embedding": 11.17,
+            "retrieval": 31.008,
+            "reranking": 2117.357,
+            "context_building": 1.313,
+            "llm_generation": 1989.723,
+            "citation_building": 0.126
+        },
+        "measured_stage_total_ms": 4150.764,
+        "token_usage": {
+            "input_tokens": 1739,
+            "output_tokens": 105,
+            "total_tokens": 1844
+        }
+    },
+    {
+        "id": 48,
+        "question": "How do I create a React root in the browser?",
+        "intent": "code_example",
+        "candidate_count": 26,
+        "reranked_count": 10,
+        "answer_length": 881,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.099,
+            "embedding": 12.344,
+            "retrieval": 55.55,
+            "reranking": 855.45,
+            "context_building": 0.943,
+            "llm_generation": 3872.678,
+            "citation_building": 0.186
+        },
+        "measured_stage_total_ms": 4797.25,
+        "token_usage": {
+            "input_tokens": 1454,
+            "output_tokens": 211,
+            "total_tokens": 1665
+        }
+    },
+    {
+        "id": 49,
+        "question": "How can React attach to HTML rendered on the server?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1151,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.128,
+            "embedding": 15.89,
+            "retrieval": 34.808,
+            "reranking": 1843.272,
+            "context_building": 2.664,
+            "llm_generation": 4435.206,
+            "citation_building": 0.209
+        },
+        "measured_stage_total_ms": 6332.177,
+        "token_usage": {
+            "input_tokens": 2224,
+            "output_tokens": 257,
+            "total_tokens": 2481
+        }
+    },
+    {
+        "id": 50,
+        "question": "What is StrictMode used for?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 6,
+        "answer_length": 518,
+        "citation_count": 1,
+        "latency_ms": {
+            "intent_detection": 0.042,
+            "embedding": 14.028,
+            "retrieval": 43.828,
+            "reranking": 1654.425,
+            "context_building": 0.73,
+            "llm_generation": 2681.47,
+            "citation_building": 0.143
+        },
+        "measured_stage_total_ms": 4394.666,
+        "token_usage": {
+            "input_tokens": 1075,
+            "output_tokens": 99,
+            "total_tokens": 1174
+        }
+    },
+    {
+        "id": 51,
+        "question": "How can I measure rendering performance of a component tree?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 1118,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.061,
+            "embedding": 15.141,
+            "retrieval": 19.503,
+            "reranking": 1475.707,
+            "context_building": 1.053,
+            "llm_generation": 3599.039,
+            "citation_building": 0.466
+        },
+        "measured_stage_total_ms": 5110.97,
+        "token_usage": {
+            "input_tokens": 1601,
+            "output_tokens": 245,
+            "total_tokens": 1846
+        }
+    },
+    {
+        "id": 52,
+        "question": "What is a Fragment in React?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 656,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.079,
+            "embedding": 13.117,
+            "retrieval": 26.008,
+            "reranking": 1743.637,
+            "context_building": 1.29,
+            "llm_generation": 3084.891,
+            "citation_building": 0.133
+        },
+        "measured_stage_total_ms": 4869.155,
+        "token_usage": {
+            "input_tokens": 1592,
+            "output_tokens": 162,
+            "total_tokens": 1754
+        }
+    },
+    {
+        "id": 53,
+        "question": "How do I define a class component?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 798,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.11,
+            "embedding": 14.271,
+            "retrieval": 35.565,
+            "reranking": 1531.916,
+            "context_building": 0.988,
+            "llm_generation": 3249.285,
+            "citation_building": 0.167
+        },
+        "measured_stage_total_ms": 4832.302,
+        "token_usage": {
+            "input_tokens": 1882,
+            "output_tokens": 185,
+            "total_tokens": 2067
+        }
+    },
+    {
+        "id": 54,
+        "question": "What does PureComponent do?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 538,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.072,
+            "embedding": 11.299,
+            "retrieval": 31.557,
+            "reranking": 1591.149,
+            "context_building": 0.522,
+            "llm_generation": 2290.335,
+            "citation_building": 0.148
+        },
+        "measured_stage_total_ms": 3925.082,
+        "token_usage": {
+            "input_tokens": 829,
+            "output_tokens": 119,
+            "total_tokens": 948
+        }
+    },
+    {
+        "id": 55,
+        "question": "How can I check whether a value is a React element?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 923,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.069,
+            "embedding": 14.137,
+            "retrieval": 12.008,
+            "reranking": 1453.118,
+            "context_building": 1.15,
+            "llm_generation": 3523.142,
+            "citation_building": 0.243
+        },
+        "measured_stage_total_ms": 5003.867,
+        "token_usage": {
+            "input_tokens": 1770,
+            "output_tokens": 225,
+            "total_tokens": 1995
+        }
+    },
+    {
+        "id": 56,
+        "question": "What does cloneElement do?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 6,
+        "answer_length": 720,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.059,
+            "embedding": 14.195,
+            "retrieval": 29.3,
+            "reranking": 1911.242,
+            "context_building": 0.8,
+            "llm_generation": 3195.41,
+            "citation_building": 0.142
+        },
+        "measured_stage_total_ms": 5151.148,
+        "token_usage": {
+            "input_tokens": 1313,
+            "output_tokens": 168,
+            "total_tokens": 1481
+        }
+    },
+    {
+        "id": 57,
+        "question": "How can I create a React element without JSX?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 725,
+        "citation_count": 8,
+        "latency_ms": {
+            "intent_detection": 0.075,
+            "embedding": 12.236,
+            "retrieval": 42.542,
+            "reranking": 1687.903,
+            "context_building": 1.778,
+            "llm_generation": 3157.143,
+            "citation_building": 0.125
+        },
+        "measured_stage_total_ms": 4901.802,
+        "token_usage": {
+            "input_tokens": 2055,
+            "output_tokens": 178,
+            "total_tokens": 2233
+        }
+    },
+    {
+        "id": 58,
+        "question": "What is createRef used for?",
+        "intent": "explanation",
+        "candidate_count": 23,
+        "reranked_count": 8,
+        "answer_length": 1342,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.037,
+            "embedding": 11.551,
+            "retrieval": 45.823,
+            "reranking": 1766.958,
+            "context_building": 0.634,
+            "llm_generation": 4448.011,
+            "citation_building": 0.114
+        },
+        "measured_stage_total_ms": 6273.128,
+        "token_usage": {
+            "input_tokens": 1303,
+            "output_tokens": 301,
+            "total_tokens": 1604
+        }
+    },
+    {
+        "id": 59,
+        "question": "How can I render a component only when a condition is true?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 934,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.079,
+            "embedding": 12.057,
+            "retrieval": 17.289,
+            "reranking": 1629.368,
+            "context_building": 1.643,
+            "llm_generation": 4224.33,
+            "citation_building": 0.208
+        },
+        "measured_stage_total_ms": 5884.974,
+        "token_usage": {
+            "input_tokens": 2136,
+            "output_tokens": 243,
+            "total_tokens": 2379
+        }
+    },
+    {
+        "id": 60,
+        "question": "Why should list items have stable keys?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 0,
+        "answer_length": 57,
+        "citation_count": 0,
+        "latency_ms": {
+            "intent_detection": 0.066,
+            "embedding": 12.391,
+            "retrieval": 10.709,
+            "reranking": 1580.55
+        },
+        "measured_stage_total_ms": 1603.716,
+        "token_usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "total_tokens": 0
+        }
+    },
+    {
+        "id": 61,
+        "question": "How do I render an array as a list of React elements?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 4,
+        "answer_length": 1481,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.074,
+            "embedding": 12.659,
+            "retrieval": 27.813,
+            "reranking": 1512.19,
+            "context_building": 1.732,
+            "llm_generation": 5410.668,
+            "citation_building": 0.133
+        },
+        "measured_stage_total_ms": 6965.269,
+        "token_usage": {
+            "input_tokens": 1415,
+            "output_tokens": 401,
+            "total_tokens": 1816
+        }
+    },
+    {
+        "id": 62,
+        "question": "How can I keep a component's rendering logic pure?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 7,
+        "answer_length": 989,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.045,
+            "embedding": 11.64,
+            "retrieval": 29.658,
+            "reranking": 1648.205,
+            "context_building": 1.699,
+            "llm_generation": 3806.365,
+            "citation_building": 0.164
+        },
+        "measured_stage_total_ms": 5497.776,
+        "token_usage": {
+            "input_tokens": 2045,
+            "output_tokens": 199,
+            "total_tokens": 2244
+        }
+    },
+    {
+        "id": 63,
+        "question": "What does it mean that React state is a component's memory?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 4,
+        "answer_length": 745,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.058,
+            "embedding": 12.737,
+            "retrieval": 18.523,
+            "reranking": 1719.387,
+            "context_building": 0.962,
+            "llm_generation": 2684.042,
+            "citation_building": 0.251
+        },
+        "measured_stage_total_ms": 4435.96,
+        "token_usage": {
+            "input_tokens": 1186,
+            "output_tokens": 142,
+            "total_tokens": 1328
+        }
+    },
+    {
+        "id": 64,
+        "question": "Why does React state behave like a snapshot?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 1156,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.053,
+            "embedding": 23.974,
+            "retrieval": 27.016,
+            "reranking": 1634.193,
+            "context_building": 1.422,
+            "llm_generation": 3413.7,
+            "citation_building": 0.186
+        },
+        "measured_stage_total_ms": 5100.544,
+        "token_usage": {
+            "input_tokens": 1850,
+            "output_tokens": 219,
+            "total_tokens": 2069
+        }
+    },
+    {
+        "id": 65,
+        "question": "How does React process multiple state updates in one event handler?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 989,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.09,
+            "embedding": 12.537,
+            "retrieval": 12.489,
+            "reranking": 1657.39,
+            "context_building": 1.663,
+            "llm_generation": 4162.63,
+            "citation_building": 0.282
+        },
+        "measured_stage_total_ms": 5847.081,
+        "token_usage": {
+            "input_tokens": 2834,
+            "output_tokens": 209,
+            "total_tokens": 3043
+        }
+    },
+    {
+        "id": 66,
+        "question": "How can component state be reset when switching views?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 1064,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.062,
+            "embedding": 12.63,
+            "retrieval": 18.062,
+            "reranking": 1544.334,
+            "context_building": 1.772,
+            "llm_generation": 4033.119,
+            "citation_building": 0.201
+        },
+        "measured_stage_total_ms": 5610.18,
+        "token_usage": {
+            "input_tokens": 2879,
+            "output_tokens": 282,
+            "total_tokens": 3161
+        }
+    },
+    {
+        "id": 67,
+        "question": "How should I decide what state to store?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 1,
+        "answer_length": 1026,
+        "citation_count": 1,
+        "latency_ms": {
+            "intent_detection": 0.072,
+            "embedding": 11.936,
+            "retrieval": 13.536,
+            "reranking": 1497.088,
+            "context_building": 0.475,
+            "llm_generation": 3753.269,
+            "citation_building": 0.04
+        },
+        "measured_stage_total_ms": 5276.416,
+        "token_usage": {
+            "input_tokens": 726,
+            "output_tokens": 218,
+            "total_tokens": 944
+        }
+    },
+    {
+        "id": 68,
+        "question": "What is lifting state up?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 693,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.058,
+            "embedding": 12.273,
+            "retrieval": 25.302,
+            "reranking": 1272.064,
+            "context_building": 12.494,
+            "llm_generation": 2549.854,
+            "citation_building": 0.068
+        },
+        "measured_stage_total_ms": 3872.113,
+        "token_usage": {
+            "input_tokens": 1493,
+            "output_tokens": 133,
+            "total_tokens": 1626
+        }
+    },
+    {
+        "id": 69,
+        "question": "When is a reducer useful instead of multiple useState calls?",
+        "intent": "explanation",
+        "candidate_count": 40,
+        "reranked_count": 7,
+        "answer_length": 1208,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.055,
+            "embedding": 14.535,
+            "retrieval": 40.622,
+            "reranking": 2914.442,
+            "context_building": 1.663,
+            "llm_generation": 3921.724,
+            "citation_building": 0.169
+        },
+        "measured_stage_total_ms": 6893.21,
+        "token_usage": {
+            "input_tokens": 1908,
+            "output_tokens": 237,
+            "total_tokens": 2145
+        }
+    },
+    {
+        "id": 70,
+        "question": "How can reducer state be shared through context?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 1646,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.081,
+            "embedding": 12.331,
+            "retrieval": 12.23,
+            "reranking": 1544.484,
+            "context_building": 0.907,
+            "llm_generation": 5238.631,
+            "citation_building": 0.151
+        },
+        "measured_stage_total_ms": 6808.815,
+        "token_usage": {
+            "input_tokens": 1608,
+            "output_tokens": 342,
+            "total_tokens": 1950
+        }
+    },
+    {
+        "id": 71,
+        "question": "How do I write a custom Hook to reuse stateful logic?",
+        "intent": "code_example",
+        "candidate_count": 26,
+        "reranked_count": 6,
+        "answer_length": 1375,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.048,
+            "embedding": 14.884,
+            "retrieval": 29.359,
+            "reranking": 2085.994,
+            "context_building": 2.622,
+            "llm_generation": 4467.129,
+            "citation_building": 0.219
+        },
+        "measured_stage_total_ms": 6600.255,
+        "token_usage": {
+            "input_tokens": 2438,
+            "output_tokens": 320,
+            "total_tokens": 2758
+        }
+    },
+    {
+        "id": 72,
+        "question": "How can a component synchronize with an external system?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1619,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.074,
+            "embedding": 13.211,
+            "retrieval": 15.262,
+            "reranking": 1550.55,
+            "context_building": 1.92,
+            "llm_generation": 5924.548,
+            "citation_building": 0.373
+        },
+        "measured_stage_total_ms": 7505.938,
+        "token_usage": {
+            "input_tokens": 2782,
+            "output_tokens": 371,
+            "total_tokens": 3153
+        }
+    },
+    {
+        "id": 73,
+        "question": "What is the lifecycle of a React Effect?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 1240,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.062,
+            "embedding": 14.631,
+            "retrieval": 22.572,
+            "reranking": 1518.057,
+            "context_building": 0.662,
+            "llm_generation": 3810.166,
+            "citation_building": 0.066
+        },
+        "measured_stage_total_ms": 5366.216,
+        "token_usage": {
+            "input_tokens": 1380,
+            "output_tokens": 252,
+            "total_tokens": 1632
+        }
+    },
+    {
+        "id": 74,
+        "question": "How can event-specific logic be separated from Effect logic?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 1229,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.074,
+            "embedding": 12.726,
+            "retrieval": 9.901,
+            "reranking": 1574.524,
+            "context_building": 0.569,
+            "llm_generation": 4535.555,
+            "citation_building": 0.171
+        },
+        "measured_stage_total_ms": 6133.52,
+        "token_usage": {
+            "input_tokens": 982,
+            "output_tokens": 251,
+            "total_tokens": 1233
+        }
+    },
+    {
+        "id": 75,
+        "question": "How can I remove unnecessary useEffect dependencies?",
+        "intent": "explanation",
+        "candidate_count": 30,
+        "reranked_count": 10,
+        "answer_length": 1813,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.071,
+            "embedding": 12.347,
+            "retrieval": 51.024,
+            "reranking": 2814.254,
+            "context_building": 2.536,
+            "llm_generation": 5555.503,
+            "citation_building": 0.127
+        },
+        "measured_stage_total_ms": 8435.862,
+        "token_usage": {
+            "input_tokens": 3527,
+            "output_tokens": 401,
+            "total_tokens": 3928
+        }
+    },
+    {
+        "id": 76,
+        "question": "How can I calculate derived data without another Effect?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 0,
+        "answer_length": 57,
+        "citation_count": 0,
+        "latency_ms": {
+            "intent_detection": 0.047,
+            "embedding": 14.464,
+            "retrieval": 13.396,
+            "reranking": 2000.616
+        },
+        "measured_stage_total_ms": 2028.523,
+        "token_usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "total_tokens": 0
+        }
+    },
+    {
+        "id": 77,
+        "question": "How can I update an array in state without mutating it?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 2654,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.064,
+            "embedding": 15.184,
+            "retrieval": 14.875,
+            "reranking": 1966.531,
+            "context_building": 13.489,
+            "llm_generation": 9032.577,
+            "citation_building": 0.159
+        },
+        "measured_stage_total_ms": 11042.879,
+        "token_usage": {
+            "input_tokens": 2711,
+            "output_tokens": 653,
+            "total_tokens": 3364
+        }
+    },
+    {
+        "id": 78,
+        "question": "How should I update a nested object in state?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1148,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.067,
+            "embedding": 16.471,
+            "retrieval": 23.998,
+            "reranking": 1738.795,
+            "context_building": 1.781,
+            "llm_generation": 4705.206,
+            "citation_building": 0.151
+        },
+        "measured_stage_total_ms": 6486.469,
+        "token_usage": {
+            "input_tokens": 2206,
+            "output_tokens": 290,
+            "total_tokens": 2496
+        }
+    },
+    {
+        "id": 79,
+        "question": "How do JavaScript expressions work inside JSX?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1734,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.065,
+            "embedding": 18.633,
+            "retrieval": 68.75,
+            "reranking": 1567.164,
+            "context_building": 2.124,
+            "llm_generation": 6325.657,
+            "citation_building": 0.378
+        },
+        "measured_stage_total_ms": 7982.771,
+        "token_usage": {
+            "input_tokens": 2344,
+            "output_tokens": 448,
+            "total_tokens": 2792
+        }
+    },
+    {
+        "id": 80,
+        "question": "How do I write markup in a React component?",
+        "intent": "code_example",
+        "candidate_count": 28,
+        "reranked_count": 10,
+        "answer_length": 1048,
+        "citation_count": 6,
+        "latency_ms": {
+            "intent_detection": 0.049,
+            "embedding": 13.271,
+            "retrieval": 46.332,
+            "reranking": 1251.122,
+            "context_building": 1.073,
+            "llm_generation": 4124.412,
+            "citation_building": 0.354
+        },
+        "measured_stage_total_ms": 5436.613,
+        "token_usage": {
+            "input_tokens": 1874,
+            "output_tokens": 250,
+            "total_tokens": 2124
+        }
+    },
+    {
+        "id": 81,
+        "question": "How do I export a reusable component from a separate file?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 7,
+        "answer_length": 1065,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.141,
+            "embedding": 17.486,
+            "retrieval": 14.323,
+            "reranking": 1398.141,
+            "context_building": 0.974,
+            "llm_generation": 3883.392,
+            "citation_building": 0.204
+        },
+        "measured_stage_total_ms": 5314.661,
+        "token_usage": {
+            "input_tokens": 2277,
+            "output_tokens": 247,
+            "total_tokens": 2524
+        }
+    },
+    {
+        "id": 82,
+        "question": "How can I break a UI into React components?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 1283,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.1,
+            "embedding": 13.704,
+            "retrieval": 70.345,
+            "reranking": 972.999,
+            "context_building": 0.798,
+            "llm_generation": 4633.983,
+            "citation_building": 0.155
+        },
+        "measured_stage_total_ms": 5692.084,
+        "token_usage": {
+            "input_tokens": 1380,
+            "output_tokens": 283,
+            "total_tokens": 1663
+        }
+    },
+    {
+        "id": 83,
+        "question": "What happens during React's render and commit phases?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 986,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.06,
+            "embedding": 16.388,
+            "retrieval": 24.258,
+            "reranking": 1410.866,
+            "context_building": 1.461,
+            "llm_generation": 3633.327,
+            "citation_building": 0.229
+        },
+        "measured_stage_total_ms": 5086.589,
+        "token_usage": {
+            "input_tokens": 1825,
+            "output_tokens": 207,
+            "total_tokens": 2032
+        }
+    },
+    {
+        "id": 84,
+        "question": "How does React represent the UI as a tree?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 1374,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.085,
+            "embedding": 12.855,
+            "retrieval": 43.889,
+            "reranking": 1389.222,
+            "context_building": 1.296,
+            "llm_generation": 4697.909,
+            "citation_building": 0.124
+        },
+        "measured_stage_total_ms": 6145.38,
+        "token_usage": {
+            "input_tokens": 2560,
+            "output_tokens": 273,
+            "total_tokens": 2833
+        }
+    },
+    {
+        "id": 85,
+        "question": "How do I handle a text input using React state?",
+        "intent": "code_example",
+        "candidate_count": 24,
+        "reranked_count": 10,
+        "answer_length": 995,
+        "citation_count": 7,
+        "latency_ms": {
+            "intent_detection": 0.09,
+            "embedding": 11.928,
+            "retrieval": 56.346,
+            "reranking": 2114.41,
+            "context_building": 2.106,
+            "llm_generation": 4176.584,
+            "citation_building": 0.37
+        },
+        "measured_stage_total_ms": 6361.834,
+        "token_usage": {
+            "input_tokens": 3185,
+            "output_tokens": 244,
+            "total_tokens": 3429
+        }
+    },
+    {
+        "id": 86,
+        "question": "How can I reference a DOM node without causing a re-render?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 4,
+        "answer_length": 910,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.066,
+            "embedding": 15.313,
+            "retrieval": 39.838,
+            "reranking": 2131.676,
+            "context_building": 0.739,
+            "llm_generation": 3825.602,
+            "citation_building": 0.135
+        },
+        "measured_stage_total_ms": 6013.369,
+        "token_usage": {
+            "input_tokens": 1112,
+            "output_tokens": 227,
+            "total_tokens": 1339
+        }
+    },
+    {
+        "id": 87,
+        "question": "What is the difference between a ref value and state?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 966,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.053,
+            "embedding": 13.405,
+            "retrieval": 30.114,
+            "reranking": 1911.778,
+            "context_building": 0.888,
+            "llm_generation": 3719.418,
+            "citation_building": 0.123
+        },
+        "measured_stage_total_ms": 5675.779,
+        "token_usage": {
+            "input_tokens": 964,
+            "output_tokens": 214,
+            "total_tokens": 1178
+        }
+    },
+    {
+        "id": 88,
+        "question": "How do I get the pending status of a parent form?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 6,
+        "answer_length": 1065,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.074,
+            "embedding": 29.791,
+            "retrieval": 30.031,
+            "reranking": 1774.809,
+            "context_building": 2.172,
+            "llm_generation": 4877.308,
+            "citation_building": 0.147
+        },
+        "measured_stage_total_ms": 6714.332,
+        "token_usage": {
+            "input_tokens": 1527,
+            "output_tokens": 258,
+            "total_tokens": 1785
+        }
+    },
+    {
+        "id": 89,
+        "question": "How can I handle a form submission with the React form action prop?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 8,
+        "answer_length": 832,
+        "citation_count": 5,
+        "latency_ms": {
+            "intent_detection": 0.085,
+            "embedding": 13.906,
+            "retrieval": 25.13,
+            "reranking": 1676.122,
+            "context_building": 4.114,
+            "llm_generation": 3780.532,
+            "citation_building": 0.194
+        },
+        "measured_stage_total_ms": 5500.083,
+        "token_usage": {
+            "input_tokens": 2345,
+            "output_tokens": 195,
+            "total_tokens": 2540
+        }
+    },
+    {
+        "id": 90,
+        "question": "How do I make an input controlled by React?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 6,
+        "answer_length": 903,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.066,
+            "embedding": 14.488,
+            "retrieval": 26.187,
+            "reranking": 1849.036,
+            "context_building": 1.72,
+            "llm_generation": 4180.303,
+            "citation_building": 0.247
+        },
+        "measured_stage_total_ms": 6072.047,
+        "token_usage": {
+            "input_tokens": 1868,
+            "output_tokens": 228,
+            "total_tokens": 2096
+        }
+    },
+    {
+        "id": 91,
+        "question": "How can I create a controlled select dropdown?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 3,
+        "answer_length": 1029,
+        "citation_count": 1,
+        "latency_ms": {
+            "intent_detection": 0.069,
+            "embedding": 15.771,
+            "retrieval": 16.88,
+            "reranking": 1919.676,
+            "context_building": 1.308,
+            "llm_generation": 3554.225,
+            "citation_building": 0.224
+        },
+        "measured_stage_total_ms": 5508.153,
+        "token_usage": {
+            "input_tokens": 1160,
+            "output_tokens": 244,
+            "total_tokens": 1404
+        }
+    },
+    {
+        "id": 92,
+        "question": "How do I create a controlled textarea?",
+        "intent": "code_example",
+        "candidate_count": 24,
+        "reranked_count": 8,
+        "answer_length": 926,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.113,
+            "embedding": 13.934,
+            "retrieval": 65.147,
+            "reranking": 2184.522,
+            "context_building": 1.546,
+            "llm_generation": 3581.642,
+            "citation_building": 0.174
+        },
+        "measured_stage_total_ms": 5847.078,
+        "token_usage": {
+            "input_tokens": 1963,
+            "output_tokens": 226,
+            "total_tokens": 2189
+        }
+    },
+    {
+        "id": 93,
+        "question": "What does useActionState return?",
+        "intent": "explanation",
+        "candidate_count": 38,
+        "reranked_count": 10,
+        "answer_length": 446,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.077,
+            "embedding": 13.851,
+            "retrieval": 48.437,
+            "reranking": 2889.756,
+            "context_building": 2.8,
+            "llm_generation": 2263.673,
+            "citation_building": 0.165
+        },
+        "measured_stage_total_ms": 5218.759,
+        "token_usage": {
+            "input_tokens": 1937,
+            "output_tokens": 104,
+            "total_tokens": 2041
+        }
+    },
+    {
+        "id": 94,
+        "question": "What does useOptimistic do?",
+        "intent": "explanation",
+        "candidate_count": 33,
+        "reranked_count": 10,
+        "answer_length": 1233,
+        "citation_count": 2,
+        "latency_ms": {
+            "intent_detection": 0.055,
+            "embedding": 13.626,
+            "retrieval": 86.233,
+            "reranking": 2772.745,
+            "context_building": 2.163,
+            "llm_generation": 4165.537,
+            "citation_building": 0.071
+        },
+        "measured_stage_total_ms": 7040.43,
+        "token_usage": {
+            "input_tokens": 2532,
+            "output_tokens": 249,
+            "total_tokens": 2781
+        }
+    },
+    {
+        "id": 95,
+        "question": "What does the use client directive do?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 9,
+        "answer_length": 912,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.068,
+            "embedding": 12.982,
+            "retrieval": 23.359,
+            "reranking": 1469.075,
+            "context_building": 1.63,
+            "llm_generation": 3311.358,
+            "citation_building": 0.194
+        },
+        "measured_stage_total_ms": 4818.666,
+        "token_usage": {
+            "input_tokens": 2259,
+            "output_tokens": 188,
+            "total_tokens": 2447
+        }
+    },
+    {
+        "id": 96,
+        "question": "What is the use server directive for?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 7,
+        "answer_length": 520,
+        "citation_count": 3,
+        "latency_ms": {
+            "intent_detection": 0.048,
+            "embedding": 10.382,
+            "retrieval": 24.631,
+            "reranking": 1364.898,
+            "context_building": 0.494,
+            "llm_generation": 2386.593,
+            "citation_building": 0.069
+        },
+        "measured_stage_total_ms": 3787.115,
+        "token_usage": {
+            "input_tokens": 1181,
+            "output_tokens": 105,
+            "total_tokens": 1286
+        }
+    },
+    {
+        "id": 97,
+        "question": "How can React DevTools help inspect a component?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 5,
+        "answer_length": 924,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.059,
+            "embedding": 16.305,
+            "retrieval": 57.692,
+            "reranking": 668.983,
+            "context_building": 0.655,
+            "llm_generation": 3512.839,
+            "citation_building": 0.241
+        },
+        "measured_stage_total_ms": 4256.774,
+        "token_usage": {
+            "input_tokens": 773,
+            "output_tokens": 197,
+            "total_tokens": 970
+        }
+    },
+    {
+        "id": 98,
+        "question": "Does the React documentation describe a built-in Hook named useMagicState?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 4,
+        "answer_length": 57,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.082,
+            "embedding": 16.289,
+            "retrieval": 57.834,
+            "reranking": 654.669,
+            "context_building": 0.602,
+            "llm_generation": 1193.517,
+            "citation_building": 0.179
+        },
+        "measured_stage_total_ms": 1923.172,
+        "token_usage": {
+            "input_tokens": 835,
+            "output_tokens": 10,
+            "total_tokens": 845
+        }
+    },
+    {
+        "id": 99,
+        "question": "Does React provide a built-in Hook named useDatabaseSync for automatic database synchronization?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 4,
+        "answer_length": 57,
+        "citation_count": 4,
+        "latency_ms": {
+            "intent_detection": 0.082,
+            "embedding": 26.545,
+            "retrieval": 59.707,
+            "reranking": 1588.866,
+            "context_building": 0.446,
+            "llm_generation": 1237.99,
+            "citation_building": 0.127
+        },
+        "measured_stage_total_ms": 2913.763,
+        "token_usage": {
+            "input_tokens": 711,
+            "output_tokens": 10,
+            "total_tokens": 721
+        }
+    },
+    {
+        "id": 100,
+        "question": "What does the React use API do?",
+        "intent": "explanation",
+        "candidate_count": 20,
+        "reranked_count": 10,
+        "answer_length": 269,
+        "citation_count": 9,
+        "latency_ms": {
+            "intent_detection": 0.04,
+            "embedding": 13.403,
+            "retrieval": 46.8,
+            "reranking": 797.117,
+            "context_building": 1.716,
+            "llm_generation": 1805.648,
+            "citation_building": 0.286
+        },
+        "measured_stage_total_ms": 2665.01,
+        "token_usage": {
+            "input_tokens": 1310,
+            "output_tokens": 56,
+            "total_tokens": 1366
+        }
+    }
+]

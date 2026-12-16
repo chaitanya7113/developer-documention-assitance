@@ -5,6 +5,11 @@ __pycache__/
 .venv/
 venv/
 env/
+#Backend/evaluation/answer_quality/
+backend/evaluation/answer_quality/test_relevance.py
+backend/evaluation/answer_quality/test_citation_correctness.py
+backend/evaluation/answer_quality/test_faithfulness.py
+backend/evaluation/answer_quality/test_citation_llm.py
 
 # Django
 db.sqlite3

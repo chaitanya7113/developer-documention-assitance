@@ -1,0 +1,814 @@
+{
+    "summary": {
+        "total_questions": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "average_latency_ms": 5904.874,
+        "median_latency_ms": 5780.03,
+        "minimum_latency_ms": 1704.525,
+        "maximum_latency_ms": 12296.982
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What is useEffect in React?",
+            "status_code": 200,
+            "latency_ms": 8445.218,
+            "answer_length": 951,
+            "citation_count": 5
+        },
+        {
+            "id": 2,
+            "question": "How does useEffect cleanup work?",
+            "status_code": 200,
+            "latency_ms": 7330.401,
+            "answer_length": 1317,
+            "citation_count": 4
+        },
+        {
+            "id": 3,
+            "question": "How do I use an undocumented React feature?",
+            "status_code": 200,
+            "latency_ms": 2805.484,
+            "answer_length": 57,
+            "citation_count": 0
+        },
+        {
+            "id": 4,
+            "question": "How do I initialize state using useState?",
+            "status_code": 200,
+            "latency_ms": 6488.739,
+            "answer_length": 933,
+            "citation_count": 7
+        },
+        {
+            "id": 5,
+            "question": "How can I update state based on its previous value?",
+            "status_code": 200,
+            "latency_ms": 5506.432,
+            "answer_length": 1011,
+            "citation_count": 5
+        },
+        {
+            "id": 6,
+            "question": "Why does a state variable not update immediately after calling its setter?",
+            "status_code": 200,
+            "latency_ms": 4607.171,
+            "answer_length": 864,
+            "citation_count": 6
+        },
+        {
+            "id": 7,
+            "question": "How do I update an object stored in React state?",
+            "status_code": 200,
+            "latency_ms": 6240.602,
+            "answer_length": 925,
+            "citation_count": 7
+        },
+        {
+            "id": 8,
+            "question": "How do I add an item to an array stored in React state?",
+            "status_code": 200,
+            "latency_ms": 7663.413,
+            "answer_length": 1301,
+            "citation_count": 5
+        },
+        {
+            "id": 9,
+            "question": "What are props in React?",
+            "status_code": 200,
+            "latency_ms": 4481.47,
+            "answer_length": 624,
+            "citation_count": 9
+        },
+        {
+            "id": 10,
+            "question": "In React, how can I pass a function from a parent component to a child component through props? Explain how the child component receives the function, how it can invoke that function, and demonstrate the process with a practical example using an event handler such as onClick.",
+            "status_code": 200,
+            "latency_ms": 9143.596,
+            "answer_length": 1628,
+            "citation_count": 8
+        },
+        {
+            "id": 11,
+            "question": "How do I handle click events in React?",
+            "status_code": 200,
+            "latency_ms": 5431.353,
+            "answer_length": 982,
+            "citation_count": 7
+        },
+        {
+            "id": 12,
+            "question": "In React, how can I prevent a form from performing its default browser submission behavior, such as reloading the page when the user submits it? Explain how to use the preventDefault() method inside the form's onSubmit event handler and provide a practical code example.",
+            "status_code": 200,
+            "latency_ms": 7838.783,
+            "answer_length": 1198,
+            "citation_count": 7
+        },
+        {
+            "id": 13,
+            "question": "How does conditional rendering work in React?",
+            "status_code": 200,
+            "latency_ms": 6333.083,
+            "answer_length": 1443,
+            "citation_count": 7
+        },
+        {
+            "id": 14,
+            "question": "Why does React require keys when rendering lists?",
+            "status_code": 200,
+            "latency_ms": 4544.042,
+            "answer_length": 645,
+            "citation_count": 6
+        },
+        {
+            "id": 15,
+            "question": "What is useRef in React?",
+            "status_code": 200,
+            "latency_ms": 5617.895,
+            "answer_length": 715,
+            "citation_count": 6
+        },
+        {
+            "id": 16,
+            "question": "How can I access a DOM element using useRef?",
+            "status_code": 200,
+            "latency_ms": 6474.974,
+            "answer_length": 1037,
+            "citation_count": 5
+        },
+        {
+            "id": 17,
+            "question": "What is the difference between useState and useRef?",
+            "status_code": 200,
+            "latency_ms": 8062.354,
+            "answer_length": 1489,
+            "citation_count": 8
+        },
+        {
+            "id": 18,
+            "question": "What does useContext do in React?",
+            "status_code": 200,
+            "latency_ms": 7524.07,
+            "answer_length": 756,
+            "citation_count": 4
+        },
+        {
+            "id": 19,
+            "question": "How can I share data between deeply nested React components using context?",
+            "status_code": 200,
+            "latency_ms": 5506.28,
+            "answer_length": 970,
+            "citation_count": 1
+        },
+        {
+            "id": 20,
+            "question": "What is useReducer used for in React?",
+            "status_code": 200,
+            "latency_ms": 6486.056,
+            "answer_length": 754,
+            "citation_count": 4
+        },
+        {
+            "id": 21,
+            "question": "What is the purpose of the dispatch function in useReducer?",
+            "status_code": 200,
+            "latency_ms": 5919.385,
+            "answer_length": 678,
+            "citation_count": 5
+        },
+        {
+            "id": 22,
+            "question": "What is useMemo in React?",
+            "status_code": 200,
+            "latency_ms": 5786.304,
+            "answer_length": 754,
+            "citation_count": 6
+        },
+        {
+            "id": 23,
+            "question": "What is useCallback in React?",
+            "status_code": 200,
+            "latency_ms": 5422.746,
+            "answer_length": 613,
+            "citation_count": 5
+        },
+        {
+            "id": 24,
+            "question": "When does a useEffect run if no dependency array is provided?",
+            "status_code": 200,
+            "latency_ms": 4469.656,
+            "answer_length": 416,
+            "citation_count": 4
+        },
+        {
+            "id": 25,
+            "question": "What happens when an empty dependency array is passed to useEffect?",
+            "status_code": 200,
+            "latency_ms": 5281.412,
+            "answer_length": 609,
+            "citation_count": 6
+        },
+        {
+            "id": 26,
+            "question": "Why should I specify dependencies in useEffect?",
+            "status_code": 200,
+            "latency_ms": 5764.861,
+            "answer_length": 1164,
+            "citation_count": 5
+        },
+        {
+            "id": 27,
+            "question": "Why does React run an extra Effect setup and cleanup cycle in Strict Mode?",
+            "status_code": 200,
+            "latency_ms": 4470.541,
+            "answer_length": 815,
+            "citation_count": 6
+        },
+        {
+            "id": 28,
+            "question": "What is a custom Hook in React?",
+            "status_code": 200,
+            "latency_ms": 4293.303,
+            "answer_length": 758,
+            "citation_count": 7
+        },
+        {
+            "id": 29,
+            "question": "How can I share state between two React components?",
+            "status_code": 200,
+            "latency_ms": 4404.509,
+            "answer_length": 655,
+            "citation_count": 4
+        },
+        {
+            "id": 30,
+            "question": "How can I avoid using useEffect for values calculated from existing props or state?",
+            "status_code": 200,
+            "latency_ms": 7478.776,
+            "answer_length": 865,
+            "citation_count": 5
+        },
+        {
+            "id": 31,
+            "question": "What is the purpose of useLayoutEffect in React?",
+            "status_code": 200,
+            "latency_ms": 5038.032,
+            "answer_length": 795,
+            "citation_count": 7
+        },
+        {
+            "id": 32,
+            "question": "How is useInsertionEffect different from useEffect?",
+            "status_code": 200,
+            "latency_ms": 6225.419,
+            "answer_length": 1240,
+            "citation_count": 5
+        },
+        {
+            "id": 33,
+            "question": "How can I memoize a calculation between React renders?",
+            "status_code": 200,
+            "latency_ms": 5840.34,
+            "answer_length": 1261,
+            "citation_count": 6
+        },
+        {
+            "id": 34,
+            "question": "How can I cache a callback function between renders?",
+            "status_code": 200,
+            "latency_ms": 5159.517,
+            "answer_length": 818,
+            "citation_count": 5
+        },
+        {
+            "id": 35,
+            "question": "How can I mark a state update as non-urgent?",
+            "status_code": 200,
+            "latency_ms": 1704.525,
+            "answer_length": 57,
+            "citation_count": 0
+        },
+        {
+            "id": 36,
+            "question": "What does useDeferredValue do?",
+            "status_code": 200,
+            "latency_ms": 6862.458,
+            "answer_length": 1270,
+            "citation_count": 3
+        },
+        {
+            "id": 37,
+            "question": "How can a component read a context value?",
+            "status_code": 200,
+            "latency_ms": 4866.519,
+            "answer_length": 952,
+            "citation_count": 5
+        },
+        {
+            "id": 38,
+            "question": "How do I create context to share a value across components?",
+            "status_code": 200,
+            "latency_ms": 5882.427,
+            "answer_length": 1115,
+            "citation_count": 5
+        },
+        {
+            "id": 39,
+            "question": "What is the useId Hook used for?",
+            "status_code": 200,
+            "latency_ms": 4522.235,
+            "answer_length": 227,
+            "citation_count": 8
+        },
+        {
+            "id": 40,
+            "question": "How can a component expose a custom handle through a ref?",
+            "status_code": 200,
+            "latency_ms": 6112.334,
+            "answer_length": 1368,
+            "citation_count": 5
+        },
+        {
+            "id": 41,
+            "question": "What does useSyncExternalStore do?",
+            "status_code": 200,
+            "latency_ms": 8902.354,
+            "answer_length": 950,
+            "citation_count": 3
+        },
+        {
+            "id": 42,
+            "question": "How can a custom Hook show a debug label in React DevTools?",
+            "status_code": 200,
+            "latency_ms": 5580.758,
+            "answer_length": 817,
+            "citation_count": 6
+        },
+        {
+            "id": 43,
+            "question": "What is the lazy function used for?",
+            "status_code": 200,
+            "latency_ms": 4323.106,
+            "answer_length": 464,
+            "citation_count": 2
+        },
+        {
+            "id": 44,
+            "question": "How does Suspense display a fallback?",
+            "status_code": 200,
+            "latency_ms": 4494.313,
+            "answer_length": 643,
+            "citation_count": 3
+        },
+        {
+            "id": 45,
+            "question": "What does React.memo do?",
+            "status_code": 200,
+            "latency_ms": 5270.104,
+            "answer_length": 641,
+            "citation_count": 5
+        },
+        {
+            "id": 46,
+            "question": "How can I render children into a different DOM node?",
+            "status_code": 200,
+            "latency_ms": 4375.089,
+            "answer_length": 464,
+            "citation_count": 4
+        },
+        {
+            "id": 47,
+            "question": "What does flushSync do?",
+            "status_code": 200,
+            "latency_ms": 5708.769,
+            "answer_length": 687,
+            "citation_count": 2
+        },
+        {
+            "id": 48,
+            "question": "How do I create a React root in the browser?",
+            "status_code": 200,
+            "latency_ms": 4783.725,
+            "answer_length": 861,
+            "citation_count": 3
+        },
+        {
+            "id": 49,
+            "question": "How can React attach to HTML rendered on the server?",
+            "status_code": 200,
+            "latency_ms": 6715.765,
+            "answer_length": 1054,
+            "citation_count": 6
+        },
+        {
+            "id": 50,
+            "question": "What is StrictMode used for?",
+            "status_code": 200,
+            "latency_ms": 4325.429,
+            "answer_length": 518,
+            "citation_count": 1
+        },
+        {
+            "id": 51,
+            "question": "How can I measure rendering performance of a component tree?",
+            "status_code": 200,
+            "latency_ms": 5279.346,
+            "answer_length": 912,
+            "citation_count": 6
+        },
+        {
+            "id": 52,
+            "question": "What is a Fragment in React?",
+            "status_code": 200,
+            "latency_ms": 5438.598,
+            "answer_length": 663,
+            "citation_count": 3
+        },
+        {
+            "id": 53,
+            "question": "How do I define a class component?",
+            "status_code": 200,
+            "latency_ms": 5124.037,
+            "answer_length": 798,
+            "citation_count": 2
+        },
+        {
+            "id": 54,
+            "question": "What does PureComponent do?",
+            "status_code": 200,
+            "latency_ms": 4799.471,
+            "answer_length": 532,
+            "citation_count": 3
+        },
+        {
+            "id": 55,
+            "question": "How can I check whether a value is a React element?",
+            "status_code": 200,
+            "latency_ms": 7037.903,
+            "answer_length": 923,
+            "citation_count": 4
+        },
+        {
+            "id": 56,
+            "question": "What does cloneElement do?",
+            "status_code": 200,
+            "latency_ms": 5115.74,
+            "answer_length": 691,
+            "citation_count": 2
+        },
+        {
+            "id": 57,
+            "question": "How can I create a React element without JSX?",
+            "status_code": 200,
+            "latency_ms": 5253.889,
+            "answer_length": 725,
+            "citation_count": 8
+        },
+        {
+            "id": 58,
+            "question": "What is createRef used for?",
+            "status_code": 200,
+            "latency_ms": 7260.027,
+            "answer_length": 1346,
+            "citation_count": 2
+        },
+        {
+            "id": 59,
+            "question": "How can I render a component only when a condition is true?",
+            "status_code": 200,
+            "latency_ms": 7154.393,
+            "answer_length": 957,
+            "citation_count": 6
+        },
+        {
+            "id": 60,
+            "question": "Why should list items have stable keys?",
+            "status_code": 200,
+            "latency_ms": 1734.747,
+            "answer_length": 57,
+            "citation_count": 0
+        },
+        {
+            "id": 61,
+            "question": "How do I render an array as a list of React elements?",
+            "status_code": 200,
+            "latency_ms": 6157.663,
+            "answer_length": 1021,
+            "citation_count": 4
+        },
+        {
+            "id": 62,
+            "question": "How can I keep a component's rendering logic pure?",
+            "status_code": 200,
+            "latency_ms": 6347.57,
+            "answer_length": 1139,
+            "citation_count": 6
+        },
+        {
+            "id": 63,
+            "question": "What does it mean that React state is a component's memory?",
+            "status_code": 200,
+            "latency_ms": 4783.113,
+            "answer_length": 749,
+            "citation_count": 4
+        },
+        {
+            "id": 64,
+            "question": "Why does React state behave like a snapshot?",
+            "status_code": 200,
+            "latency_ms": 6159.307,
+            "answer_length": 1255,
+            "citation_count": 3
+        },
+        {
+            "id": 65,
+            "question": "How does React process multiple state updates in one event handler?",
+            "status_code": 200,
+            "latency_ms": 5472.042,
+            "answer_length": 984,
+            "citation_count": 5
+        },
+        {
+            "id": 66,
+            "question": "How can component state be reset when switching views?",
+            "status_code": 200,
+            "latency_ms": 6168.241,
+            "answer_length": 988,
+            "citation_count": 6
+        },
+        {
+            "id": 67,
+            "question": "How should I decide what state to store?",
+            "status_code": 200,
+            "latency_ms": 5834.249,
+            "answer_length": 1142,
+            "citation_count": 1
+        },
+        {
+            "id": 68,
+            "question": "What is lifting state up?",
+            "status_code": 200,
+            "latency_ms": 4862.484,
+            "answer_length": 740,
+            "citation_count": 2
+        },
+        {
+            "id": 69,
+            "question": "When is a reducer useful instead of multiple useState calls?",
+            "status_code": 200,
+            "latency_ms": 7808.581,
+            "answer_length": 1218,
+            "citation_count": 3
+        },
+        {
+            "id": 70,
+            "question": "How can reducer state be shared through context?",
+            "status_code": 200,
+            "latency_ms": 7639.115,
+            "answer_length": 1627,
+            "citation_count": 3
+        },
+        {
+            "id": 71,
+            "question": "How do I write a custom Hook to reuse stateful logic?",
+            "status_code": 200,
+            "latency_ms": 7904.737,
+            "answer_length": 1331,
+            "citation_count": 2
+        },
+        {
+            "id": 72,
+            "question": "How can a component synchronize with an external system?",
+            "status_code": 200,
+            "latency_ms": 8473.494,
+            "answer_length": 1650,
+            "citation_count": 5
+        },
+        {
+            "id": 73,
+            "question": "What is the lifecycle of a React Effect?",
+            "status_code": 200,
+            "latency_ms": 6091.182,
+            "answer_length": 1263,
+            "citation_count": 2
+        },
+        {
+            "id": 74,
+            "question": "How can event-specific logic be separated from Effect logic?",
+            "status_code": 200,
+            "latency_ms": 7332.947,
+            "answer_length": 1458,
+            "citation_count": 3
+        },
+        {
+            "id": 75,
+            "question": "How can I remove unnecessary useEffect dependencies?",
+            "status_code": 200,
+            "latency_ms": 10038.855,
+            "answer_length": 1783,
+            "citation_count": 6
+        },
+        {
+            "id": 76,
+            "question": "How can I calculate derived data without another Effect?",
+            "status_code": 200,
+            "latency_ms": 3087.393,
+            "answer_length": 57,
+            "citation_count": 0
+        },
+        {
+            "id": 77,
+            "question": "How can I update an array in state without mutating it?",
+            "status_code": 200,
+            "latency_ms": 11470.379,
+            "answer_length": 2350,
+            "citation_count": 5
+        },
+        {
+            "id": 78,
+            "question": "How should I update a nested object in state?",
+            "status_code": 200,
+            "latency_ms": 7765.012,
+            "answer_length": 1575,
+            "citation_count": 5
+        },
+        {
+            "id": 79,
+            "question": "How do JavaScript expressions work inside JSX?",
+            "status_code": 200,
+            "latency_ms": 12296.982,
+            "answer_length": 1597,
+            "citation_count": 5
+        },
+        {
+            "id": 80,
+            "question": "How do I write markup in a React component?",
+            "status_code": 200,
+            "latency_ms": 5372.552,
+            "answer_length": 990,
+            "citation_count": 6
+        },
+        {
+            "id": 81,
+            "question": "How do I export a reusable component from a separate file?",
+            "status_code": 200,
+            "latency_ms": 6142.659,
+            "answer_length": 1065,
+            "citation_count": 5
+        },
+        {
+            "id": 82,
+            "question": "How can I break a UI into React components?",
+            "status_code": 200,
+            "latency_ms": 5717.834,
+            "answer_length": 1315,
+            "citation_count": 5
+        },
+        {
+            "id": 83,
+            "question": "What happens during React's render and commit phases?",
+            "status_code": 200,
+            "latency_ms": 6605.463,
+            "answer_length": 1213,
+            "citation_count": 7
+        },
+        {
+            "id": 84,
+            "question": "How does React represent the UI as a tree?",
+            "status_code": 200,
+            "latency_ms": 5276.366,
+            "answer_length": 1223,
+            "citation_count": 4
+        },
+        {
+            "id": 85,
+            "question": "How do I handle a text input using React state?",
+            "status_code": 200,
+            "latency_ms": 8360.376,
+            "answer_length": 1230,
+            "citation_count": 7
+        },
+        {
+            "id": 86,
+            "question": "How can I reference a DOM node without causing a re-render?",
+            "status_code": 200,
+            "latency_ms": 6223.392,
+            "answer_length": 1052,
+            "citation_count": 4
+        },
+        {
+            "id": 87,
+            "question": "What is the difference between a ref value and state?",
+            "status_code": 200,
+            "latency_ms": 5253.304,
+            "answer_length": 928,
+            "citation_count": 3
+        },
+        {
+            "id": 88,
+            "question": "How do I get the pending status of a parent form?",
+            "status_code": 200,
+            "latency_ms": 6257.165,
+            "answer_length": 1072,
+            "citation_count": 2
+        },
+        {
+            "id": 89,
+            "question": "How can I handle a form submission with the React form action prop?",
+            "status_code": 200,
+            "latency_ms": 5773.756,
+            "answer_length": 832,
+            "citation_count": 5
+        },
+        {
+            "id": 90,
+            "question": "How do I make an input controlled by React?",
+            "status_code": 200,
+            "latency_ms": 6320.429,
+            "answer_length": 903,
+            "citation_count": 4
+        },
+        {
+            "id": 91,
+            "question": "How can I create a controlled select dropdown?",
+            "status_code": 200,
+            "latency_ms": 5964.686,
+            "answer_length": 1029,
+            "citation_count": 1
+        },
+        {
+            "id": 92,
+            "question": "How do I create a controlled textarea?",
+            "status_code": 200,
+            "latency_ms": 6581.29,
+            "answer_length": 926,
+            "citation_count": 3
+        },
+        {
+            "id": 93,
+            "question": "What does useActionState return?",
+            "status_code": 200,
+            "latency_ms": 6227.163,
+            "answer_length": 449,
+            "citation_count": 4
+        },
+        {
+            "id": 94,
+            "question": "What does useOptimistic do?",
+            "status_code": 200,
+            "latency_ms": 7577.55,
+            "answer_length": 1194,
+            "citation_count": 2
+        },
+        {
+            "id": 95,
+            "question": "What does the use client directive do?",
+            "status_code": 200,
+            "latency_ms": 4754.752,
+            "answer_length": 916,
+            "citation_count": 4
+        },
+        {
+            "id": 96,
+            "question": "What is the use server directive for?",
+            "status_code": 200,
+            "latency_ms": 3664.675,
+            "answer_length": 393,
+            "citation_count": 3
+        },
+        {
+            "id": 97,
+            "question": "How can React DevTools help inspect a component?",
+            "status_code": 200,
+            "latency_ms": 4647.466,
+            "answer_length": 926,
+            "citation_count": 4
+        },
+        {
+            "id": 98,
+            "question": "Does the React documentation describe a built-in Hook named useMagicState?",
+            "status_code": 200,
+            "latency_ms": 1928.368,
+            "answer_length": 57,
+            "citation_count": 4
+        },
+        {
+            "id": 99,
+            "question": "Does React provide a built-in Hook named useDatabaseSync for automatic database synchronization?",
+            "status_code": 200,
+            "latency_ms": 3026.967,
+            "answer_length": 57,
+            "citation_count": 4
+        },
+        {
+            "id": 100,
+            "question": "What does the React use API do?",
+            "status_code": 200,
+            "latency_ms": 2403.536,
+            "answer_length": 269,
+            "citation_count": 9
+        }
+    ],
+    "failed_results": []
+}

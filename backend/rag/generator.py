@@ -17,7 +17,7 @@ llm = ChatOpenAI(
 
 
 
-def generate_answer(question, context):
+def generate_answer(question, context, return_usage=False):
     prompt = f"""
 You are a developer documentation assistant.
 
@@ -71,6 +71,22 @@ Answer:
     response = llm.invoke(prompt)
     answer = response.content
 
+    usage = response.usage_metadata or {}
+
+    token_usage = {
+        "input_tokens": usage.get("input_tokens", 0),
+        "output_tokens": usage.get("output_tokens", 0),
+        "total_tokens": usage.get("total_tokens", 0)
+    }
+
     print("LLM raw answer:", repr(answer))
+
+    if return_usage:
+        return {
+            "answer": answer,
+            "token_usage": token_usage
+        }
+
+
 
     return answer

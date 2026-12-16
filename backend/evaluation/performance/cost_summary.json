@@ -1,0 +1,15 @@
+{
+    "model": "gpt-4o-mini",
+    "pricing_currency": "USD",
+    "pricing_per_1m_tokens": {
+        "input": 0.15,
+        "output": 0.6
+    },
+    "total_questions": 100,
+    "total_input_tokens": 194410,
+    "total_output_tokens": 20953,
+    "input_cost_usd": 0.0291615,
+    "output_cost_usd": 0.0125718,
+    "total_cost_usd": 0.0417333,
+    "average_cost_per_question_usd": 0.00041733
+}
