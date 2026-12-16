@@ -71,6 +71,7 @@ def chat(request):
 
     print("Question:", question)
     print("Detected Intent:", query_intent)
+    
 
     
     allowed_filters = {
@@ -136,14 +137,16 @@ def chat(request):
     final_results = rerank_results(
     question=question,
     results=candidate_results,
-    top_k=5,
+    top_k=10,
     prefer_code=include_code,
     function_names=function_names,
     )
 
-    print("\n--- RERANKED RESULTS ---")
-
+    
+    print("---"*50, "RERANKED RESULTS", "---"*50)
     for index, result in enumerate(final_results, start=1):
+
+        print(f"\nRank: {index}")
         payload = result["payload"]
 
         print(f"\nRank: {index}")
@@ -161,9 +164,6 @@ def chat(request):
         if result["score"] >= RERANKER_THRESHOLD
     ]
 
-    citations = build_citations(final_results)
-
-   
 
     # 7. If no results meet the threshold, return a default response
     if not final_results:
@@ -178,16 +178,22 @@ def chat(request):
     # 7. Build context
     context = build_context(final_results)
 
-    print("CONTEXT LENGTH:", len(context))
-    print("CONTEXT PREVIEW:", context[:1500])
+    # print("CONTEXT LENGTH:", len(context))
+    # print("CONTEXT PREVIEW:", context[:1500])
 
     # 8. Generate answer
     answer = generate_answer(question, context)
 
    
 
-
+    print("---"*10, "GENERATED ANSWER", "---"*10)
     print("GENERATED ANSWER:", repr(answer))
+
+    citations = build_citations(final_results)
+
+    print("---"*50, "CITATIONS", "---"*50)
+    for citation in citations:
+        print(citation)
 
     return Response({
         "question": question,

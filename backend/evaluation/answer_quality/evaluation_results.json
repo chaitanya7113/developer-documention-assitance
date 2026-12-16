@@ -1,0 +1,2396 @@
+{
+    "summary": {
+        "total_records": 100,
+        "answer_relevance": {
+            "evaluated": 100,
+            "average_score": 4.78
+        },
+        "faithfulness": {
+            "evaluated": 100,
+            "average_score": 4.9
+        },
+        "citation_correctness": {
+            "evaluated": 100,
+            "average_score": 4.53
+        }
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What is useEffect in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useEffect is, including its purpose, usage, and parameters, aligning well with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "Both citations correctly support the claims made in the generated answer regarding the use of `useEffect` in React, including its purpose and usage constraints."
+            }
+        },
+        {
+            "id": 2,
+            "question": "How does useEffect cleanup work?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how the useEffect cleanup function works, including its execution timing and the relationship between setup and cleanup logic."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the cleanup function in useEffect."
+            }
+        },
+        {
+            "id": 3,
+            "question": "How do I use an undocumented React feature?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the user's question by stating that the information is unavailable in the documentation, which is relevant to the inquiry about using an undocumented feature."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "No documentation context was available. The system correctly returned its fallback answer without generating citations."
+            }
+        },
+        {
+            "id": 4,
+            "question": "How do I initialize state using useState?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to initialize state using useState, including the necessary import, the syntax for declaring state variables, and an example of updating the state."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the initialization of state using useState in React."
+            }
+        },
+        {
+            "id": 5,
+            "question": "How can I update state based on its previous value?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to update state based on its previous value in React, including the use of an updater function with examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding updating state based on its previous value in React."
+            }
+        },
+        {
+            "id": 6,
+            "question": "Why does a state variable not update immediately after calling its setter?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining that a state variable does not update immediately because calling a setter triggers a re-render, and it provides additional context about batching and performance optimization in React."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding state updates and React's batching behavior."
+            }
+        },
+        {
+            "id": 7,
+            "question": "How do I update an object stored in React state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to update an object stored in React state, including the use of spread syntax and providing a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding updating objects in React state."
+            }
+        },
+        {
+            "id": 8,
+            "question": "How do I add an item to an array stored in React state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to add an item to an array stored in React state, including the use of spread syntax and providing a relevant code example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context, specifically regarding the immutability of arrays in React state and the use of spread syntax to create a new array.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding how to add an item to an array in React state using the spread syntax and the importance of treating arrays as immutable."
+            }
+        },
+        {
+            "id": 9,
+            "question": "What are props in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what props are in React, including their purpose and how they function in the context of parent and child components."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding props in React."
+            }
+        },
+        {
+            "id": 10,
+            "question": "In React, how can I pass a function from a parent component to a child component through props? Explain how the child component receives the function, how it can invoke that function, and demonstrate the process with a practical example using an event handler such as onClick.",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely answers the question by explaining how to pass a function from a parent to a child component through props, detailing how the child receives and invokes the function, and providing a practical example using an onClick event handler."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context, particularly regarding passing functions as props and handling events.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding passing functions as props and handling events in React."
+            }
+        },
+        {
+            "id": 11,
+            "question": "How do I handle click events in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to handle click events in React, including the use of the onClick event prop and providing an example with a clear explanation."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer, as they reference sections that explain how to handle click events in React, including declaring event handlers and passing them to JSX elements."
+            }
+        },
+        {
+            "id": 12,
+            "question": "In React, how can I prevent a form from performing its default browser submission behavior, such as reloading the page when the user submits it? Explain how to use the preventDefault() method inside the form's onSubmit event handler and provide a practical code example.",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to use the preventDefault() method in the form's onSubmit event handler, and it provides a practical code example that illustrates the concept clearly."
+            },
+            "faithfulness": {
+                "faithfulness_score": 4,
+                "faithfulness_reason": "The answer is mostly supported by the context, but the example code uses 'query' as the input name, which is not explicitly mentioned in the retrieved context. The context provides examples with different input names, but the specific name 'query' is not supported.",
+                "unsupported_claims": [
+                    "The input name 'query' in the code example is not supported by the context."
+                ]
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding preventing default form submission behavior and using the preventDefault() method."
+            }
+        },
+        {
+            "id": 13,
+            "question": "How does conditional rendering work in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how conditional rendering works in React, detailing the use of `if` statements, the ternary operator, and the logical `&&` operator, which aligns perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding conditional rendering in React."
+            }
+        },
+        {
+            "id": 14,
+            "question": "Why does React require keys when rendering lists?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining why React requires keys when rendering lists, including the role of keys in identifying changes and maintaining component state."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the necessity of keys in React when rendering lists."
+            }
+        },
+        {
+            "id": 15,
+            "question": "What is useRef in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useRef is in React, including its purpose, how to declare it, and details about the returned object."
+            },
+            "faithfulness": {
+                "faithfulness_score": 4,
+                "faithfulness_reason": "The generated answer is mostly supported by the context, with a minor unsupported detail regarding the persistence of the `current` property. While it correctly states that `current` can be updated and persists across re-renders, it does not clarify that the `useRef` object itself remains the same across renders, which is a key aspect of how `useRef` works.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of useRef in React."
+            }
+        },
+        {
+            "id": 16,
+            "question": "How can I access a DOM element using useRef?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to access a DOM element using useRef, including all necessary steps and details."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding accessing a DOM element using the useRef Hook in React."
+            }
+        },
+        {
+            "id": 17,
+            "question": "What is the difference between useState and useRef?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining the differences between useState and useRef, including their purposes, effects on re-rendering, and implementation details."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the differences between useState and useRef."
+            }
+        },
+        {
+            "id": 18,
+            "question": "What does useContext do in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useContext does in React, including its purpose, how it retrieves context values, and provides a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of `useContext` in React."
+            }
+        },
+        {
+            "id": 19,
+            "question": "How can I share data between deeply nested React components using context?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to share data between deeply nested React components using context, covering the creation of context, providing its value, and consuming it in descendant components."
+            },
+            "faithfulness": {
+                "faithfulness_score": 2,
+                "faithfulness_reason": "Several claims in the answer are not supported by the context. While the context discusses the use of context to avoid prop drilling, it does not provide specific steps for creating or consuming context as described in the answer.",
+                "unsupported_claims": [
+                    "The answer provides specific code examples for creating and using context, which are not found in the retrieved documentation context."
+                ]
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The citation discusses the use of context and alternatives to it, but it does not directly support the specific steps for creating, providing, and consuming context as outlined in the generated answer."
+            }
+        },
+        {
+            "id": 20,
+            "question": "What is useReducer used for in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useReducer is, how it works, and provides an example, aligning well with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the use of useReducer in React, including its purpose, arguments, and return values."
+            }
+        },
+        {
+            "id": 21,
+            "question": "What is the purpose of the dispatch function in useReducer?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of the dispatch function in useReducer, detailing how it updates the state and triggers a re-render, while also providing a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the purpose of the dispatch function in useReducer."
+            }
+        },
+        {
+            "id": 22,
+            "question": "What is useMemo in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useMemo is, including its purpose and how it is used in React."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer about `useMemo` in React, including its purpose, usage, and caching behavior."
+            }
+        },
+        {
+            "id": 23,
+            "question": "What is useCallback in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useCallback is, including its purpose and basic usage, which aligns perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the use of useCallback in React."
+            }
+        },
+        {
+            "id": 24,
+            "question": "When does a useEffect run if no dependency array is provided?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely answers the question by explaining that the Effect runs after every commit of the component when no dependency array is provided, and it includes an example for clarity."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the behavior of useEffect when no dependency array is provided."
+            }
+        },
+        {
+            "id": 25,
+            "question": "What happens when an empty dependency array is passed to useEffect?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains that an empty dependency array causes the Effect to run only once on component mount and not on subsequent re-renders, aligning perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the behavior of useEffect with an empty dependency array."
+            }
+        },
+        {
+            "id": 26,
+            "question": "Why should I specify dependencies in useEffect?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining the importance of specifying dependencies in `useEffect`, including controlled execution, avoiding bugs, and clarity in code maintenance."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context provided.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the importance of specifying dependencies in useEffect."
+            }
+        },
+        {
+            "id": 27,
+            "question": "Why does React run an extra Effect setup and cleanup cycle in Strict Mode?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining why React runs an extra Effect setup and cleanup cycle in Strict Mode, including the purpose of identifying bugs and ensuring proper management of side effects."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the extra Effect setup and cleanup cycle in Strict Mode."
+            }
+        },
+        {
+            "id": 28,
+            "question": "What is a custom Hook in React?",
+            "answer_relevance": {
+                "relevance_score": 4,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer provides a relevant explanation of what a custom Hook is and its purpose in React, but it lacks the specific detail that the name of the function must start with 'use'."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims about custom Hooks being functions that encapsulate and reuse logic, their purpose, and the ability to create them for specific needs are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding custom Hooks in React, particularly the citation from 'reusing-logic-with-custom-hooks.md' which directly discusses the creation and purpose of custom Hooks."
+            }
+        },
+        {
+            "id": 29,
+            "question": "How can I share state between two React components?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to share state between two React components through lifting state up, passing state via props, and providing event handlers."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding sharing state between React components by lifting state up and passing it via props."
+            }
+        },
+        {
+            "id": 30,
+            "question": "How can I avoid using useEffect for values calculated from existing props or state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to avoid using `useEffect` for calculated values and provides a clear example of calculating values during rendering."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 2,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "set-state-in-effect",
+                        "file": "set-state-in-effect.md",
+                        "section": "Valid",
+                        "url": "https://react.dev/reference/eslint-plugin-react-hooks/lints/set-state-in-effect"
+                    },
+                    {
+                        "title": "components-and-hooks-must-be-pure",
+                        "file": "components-and-hooks-must-be-pure.md",
+                        "section": "Props and state are immutable",
+                        "url": "https://react.dev/reference/rules/components-and-hooks-must-be-pure"
+                    },
+                    {
+                        "title": "useEffect",
+                        "file": "useEffect.md",
+                        "section": "Reading the latest props and state from an Effect",
+                        "url": "https://react.dev/reference/react/useEffect"
+                    }
+                ],
+                "citation_reason": "The citations from 'set-state-in-effect', 'components-and-hooks-must-be-pure', and 'useEffect' do not directly support the claim about avoiding useEffect for calculated values from props or state. Only the citation from 'you-might-not-need-an-effect' is relevant."
+            }
+        },
+        {
+            "id": 31,
+            "question": "What is the purpose of useLayoutEffect in React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of useLayoutEffect, detailing its function in measuring layout before browser repaints and its implications for rendering."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 2,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "useEffect",
+                        "file": "useEffect.md",
+                        "section": "useEffect",
+                        "url": "https://react.dev/reference/react/useEffect"
+                    },
+                    {
+                        "title": "useEffectEvent",
+                        "file": "useEffectEvent.md",
+                        "section": "useEffectEvent",
+                        "url": "https://react.dev/reference/react/useEffectEvent"
+                    }
+                ],
+                "citation_reason": "The citations for 'useEffect' and 'useEffectEvent' do not support the claims made about 'useLayoutEffect'. Only the citation for 'useLayoutEffect' is relevant, but it is not included."
+            }
+        },
+        {
+            "id": 32,
+            "question": "How is useInsertionEffect different from useEffect?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the differences between useInsertionEffect and useEffect, covering purpose, execution timing, state updates, and cleanup behavior, which are all relevant to the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the differences between useInsertionEffect and useEffect."
+            }
+        },
+        {
+            "id": 33,
+            "question": "How can I memoize a calculation between React renders?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to use the `useMemo` hook to memoize a calculation between React renders, including code examples and details about dependencies."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of the `useMemo` hook for memoizing calculations between React renders."
+            }
+        },
+        {
+            "id": 34,
+            "question": "How can I cache a callback function between renders?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to cache a callback function between renders using the `useCallback` Hook, including a clear example and necessary details."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "Both citations correctly support the claims made in the generated answer about using `useCallback` to cache a function definition between re-renders."
+            }
+        },
+        {
+            "id": 35,
+            "question": "How can I mark a state update as non-urgent?",
+            "answer_relevance": {
+                "relevance_score": 0,
+                "relevance_category": "irrelevant",
+                "relevance_reason": "The generated answer does not address the user's question about marking a state update as non-urgent and instead states that the information is unavailable."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "No documentation context was available. The system correctly returned its fallback answer without generating citations."
+            }
+        },
+        {
+            "id": 36,
+            "question": "What does useDeferredValue do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useDeferredValue does, including its purpose and how it functions within a React component, along with a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer about `useDeferredValue`, including its purpose, functionality, and example usage."
+            }
+        },
+        {
+            "id": 37,
+            "question": "How can a component read a context value?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how a component can read a context value using both functional and class components, aligning perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding how to read context values in functional and class components."
+            }
+        },
+        {
+            "id": 38,
+            "question": "How do I create context to share a value across components?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to create context to share a value across components, including all necessary steps and code examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding creating and using context in React components."
+            }
+        },
+        {
+            "id": 39,
+            "question": "What is the useId Hook used for?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of the useId Hook, specifically its role in generating unique IDs for accessibility attributes in React components."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the use of the `useId` Hook for generating unique IDs for accessibility attributes in React components."
+            }
+        },
+        {
+            "id": 40,
+            "question": "How can a component expose a custom handle through a ref?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how a component can expose a custom handle through a ref using the `useImperativeHandle` hook, including necessary steps and an example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of `useImperativeHandle` and `forwardRef` to expose a custom handle through a ref."
+            }
+        },
+        {
+            "id": 41,
+            "question": "What does useSyncExternalStore do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what `useSyncExternalStore` does, including its purpose, how to use it, and provides an example, aligning well with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of `useSyncExternalStore`."
+            }
+        },
+        {
+            "id": 42,
+            "question": "How can a custom Hook show a debug label in React DevTools?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to use `useDebugValue` in a custom Hook to show a debug label in React DevTools, including an example and relevant details."
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "hooks",
+                        "file": "hooks.md",
+                        "section": "Other Hooks",
+                        "url": "https://react.dev/reference/react/hooks"
+                    },
+                    {
+                        "title": "exhaustive-deps",
+                        "file": "exhaustive-deps.md",
+                        "section": "Options",
+                        "url": "https://react.dev/reference/eslint-plugin-react-hooks/lints/exhaustive-deps"
+                    }
+                ],
+                "citation_reason": "The citations from 'hooks.md' and 'exhaustive-deps.md' do not support the specific claims about using 'useDebugValue' for custom Hooks, as they pertain to other hooks and ESLint settings, respectively."
+            },
+            "faithfulness": {
+                "faithfulness_score": 4,
+                "faithfulness_reason": "The generated answer is mostly supported by the context, but it incorrectly states that the label will display as `OnlineStatus: ",
+                "unsupported_claims": [
+                    "The label will display as `OnlineStatus: \"Online\"` or `OnlineStatus: \"Offline\"` based on the online status."
+                ]
+            }
+        },
+        {
+            "id": 43,
+            "question": "What is the lazy function used for?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of the lazy function, including its performance benefits and how to use it with an example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the use of the `lazy` function and its behavior with `<Suspense>`."
+            }
+        },
+        {
+            "id": 44,
+            "question": "How does Suspense display a fallback?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how Suspense displays a fallback, including the use of the `fallback` prop and providing an example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The citation from the <Suspense> section correctly supports the claim that <Suspense> displays a fallback by wrapping its children and providing a fallback prop, as demonstrated in the generated answer."
+            }
+        },
+        {
+            "id": 45,
+            "question": "What does React.memo do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what React.memo does, including its purpose and how it can be used, aligning perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "memo",
+                        "file": "memo.md",
+                        "section": "Do I still need React.memo if I use React Compiler?",
+                        "url": "https://react.dev/reference/react/memo"
+                    },
+                    {
+                        "title": "use-no-memo",
+                        "file": "use-no-memo.md",
+                        "section": "How `\"use no memo\"` opts-out of optimization",
+                        "url": "https://react.dev/reference/react-compiler/directives/use-no-memo"
+                    }
+                ],
+                "citation_reason": "The citations do not directly support the main claim about `React.memo` skipping re-renders based on unchanged props. The first citation discusses the React Compiler's optimizations, which is not relevant to the basic functionality of `React.memo`. The second citation is unrelated to `React.memo` itself."
+            }
+        },
+        {
+            "id": 46,
+            "question": "How can I render children into a different DOM node?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to render children into a different DOM node using the `createPortal` function, including a relevant code example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding the use of createPortal to render children into a different DOM node."
+            }
+        },
+        {
+            "id": 47,
+            "question": "What does flushSync do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what flushSync does, including its purpose and usage, which aligns perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the functionality and usage of flushSync."
+            }
+        },
+        {
+            "id": 48,
+            "question": "How do I create a React root in the browser?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to create a React root in the browser, including the necessary steps and code examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of `createRoot` and `root.render`."
+            }
+        },
+        {
+            "id": 49,
+            "question": "How can React attach to HTML rendered on the server?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to use `hydrateRoot` to attach React to server-rendered HTML, including a clear overview of the process and an illustrative example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 3,
+                "faithfulness_reason": "The answer partially supports the claims made, but it incorrectly states that `renderToString` should be used for server rendering when the context specifies that `renderToStaticMarkup` is for non-interactive HTML and `renderToString` is for interactive apps. Additionally, it does not mention that `renderToStaticMarkup` is not suitable for hydration.",
+                "unsupported_claims": [
+                    "The answer claims to use `renderToString` for server rendering, which is not supported by the context as it emphasizes `renderToStaticMarkup` for non-interactive HTML."
+                ]
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 2,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "renderToStaticMarkup",
+                        "file": "renderToStaticMarkup.md",
+                        "section": "Rendering a non-interactive React tree as HTML to a string",
+                        "url": "https://react.dev/reference/react-dom/server/renderToStaticMarkup"
+                    },
+                    {
+                        "title": "Server React DOM APIs",
+                        "file": "index.md",
+                        "section": "Server React DOM APIs",
+                        "url": "https://react.dev/reference/react-dom/server"
+                    }
+                ],
+                "citation_reason": "The citations for 'renderToStaticMarkup' and 'Server React DOM APIs' do not support the claims about using 'renderToString' and 'hydrateRoot' for server-side rendering and hydration. Only the citation for 'renderToString' partially supports the answer, but the other two do not relate to the interactive rendering process described."
+            }
+        },
+        {
+            "id": 50,
+            "question": "What is StrictMode used for?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of StrictMode, detailing its function in identifying bugs and issues during development, which aligns perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the purpose and functionality of StrictMode in React."
+            }
+        },
+        {
+            "id": 51,
+            "question": "How can I measure rendering performance of a component tree?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to measure rendering performance of a component tree using the Profiler component, including detailed steps and examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of the <Profiler> component to measure rendering performance in React."
+            }
+        },
+        {
+            "id": 52,
+            "question": "What is a Fragment in React?",
+            "answer_relevance": {
+                "relevance_score": 0,
+                "relevance_category": "irrelevant",
+                "relevance_reason": "The generated answer does not address the question about what a Fragment is in React and instead states that the answer could not be found."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 0,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "Fragment",
+                        "file": "Fragment.md",
+                        "section": "Props",
+                        "url": "https://react.dev/reference/react/Fragment"
+                    }
+                ],
+                "citation_reason": "The generated answer states that it couldn't find the answer in the provided documentation, which is accurate. The citation does not support the claim made in the answer, as it does not provide relevant information about what a Fragment is."
+            }
+        },
+        {
+            "id": 53,
+            "question": "How do I define a class component?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to define a class component in React, including the necessary steps and a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 1,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "Component",
+                        "file": "Component.md",
+                        "section": "`Component`",
+                        "url": "https://react.dev/reference/react/Component"
+                    }
+                ],
+                "citation_reason": "The citation provided does not support the specific claims made in the generated answer about defining a class component, as it does not reference the relevant section on defining a class component."
+            }
+        },
+        {
+            "id": 54,
+            "question": "What does PureComponent do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what PureComponent does, including its purpose of optimizing performance by skipping re-renders and performing shallow comparisons of props and state."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding `PureComponent` and its functionality."
+            }
+        },
+        {
+            "id": 55,
+            "question": "How can I check whether a value is a React element?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to check whether a value is a React element using the `isValidElement` function, including code examples and additional context."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of `isValidElement` to check if a value is a React element."
+            }
+        },
+        {
+            "id": 56,
+            "question": "What does cloneElement do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what cloneElement does, including its purpose and functionality, along with an example that illustrates its usage."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the functionality and usage of `cloneElement`."
+            }
+        },
+        {
+            "id": 57,
+            "question": "How can I create a React element without JSX?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to create a React element without JSX by using the `createElement` function, including an example that illustrates the concept clearly."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 2,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "legacy",
+                        "file": "legacy.md",
+                        "section": "Legacy APIs",
+                        "url": "https://react.dev/reference/react/legacy"
+                    },
+                    {
+                        "title": "isValidElement",
+                        "file": "isValidElement.md",
+                        "section": "Caveats",
+                        "url": "https://react.dev/reference/react/isValidElement"
+                    },
+                    {
+                        "title": "hydrateRoot",
+                        "file": "hydrateRoot.md",
+                        "section": "Parameters",
+                        "url": "https://react.dev/reference/react-dom/client/hydrateRoot"
+                    }
+                ],
+                "citation_reason": "The citations related to 'legacy', 'isValidElement', and 'hydrateRoot' do not support the claims made in the answer about creating a React element without JSX using 'createElement'. Only the citation from 'createElement.md' is relevant and supports the answer."
+            }
+        },
+        {
+            "id": 58,
+            "question": "What is createRef used for?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of createRef, including its use in class components and how it can be attached to a JSX node, which aligns perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of createRef in React class components."
+            }
+        },
+        {
+            "id": 59,
+            "question": "How can I render a component only when a condition is true?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to render a component conditionally using both the logical AND operator and an if statement, which aligns perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer, as they provide relevant information about conditional rendering in React using the logical AND operator and `if` statements, which are discussed in the retrieved context."
+            }
+        },
+        {
+            "id": 60,
+            "question": "Why should list items have stable keys?",
+            "answer_relevance": {
+                "relevance_score": 0,
+                "relevance_category": "irrelevant",
+                "relevance_reason": "The generated answer does not address the question about the importance of stable keys for list items in React and instead states that the information is unavailable."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "No documentation context was available. The system correctly returned its fallback answer without generating citations."
+            }
+        },
+        {
+            "id": 61,
+            "question": "How do I render an array as a list of React elements?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to render an array as a list of React elements, including the use of the `map()` function and the importance of assigning a `key` to each element."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer about rendering an array as a list of React elements using the `map()` function and the importance of the `key` prop."
+            }
+        },
+        {
+            "id": 62,
+            "question": "How can I keep a component's rendering logic pure?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by providing clear guidelines on how to keep a component's rendering logic pure, including avoiding side effects, ensuring idempotent outputs, and not mutating inputs."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding keeping a component's rendering logic pure."
+            }
+        },
+        {
+            "id": 63,
+            "question": "What does it mean that React state is a component's memory?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains that React state allows a component to retain information between renders and describes its role in managing data specific to each component, aligning well with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding React state as a component's memory."
+            }
+        },
+        {
+            "id": 64,
+            "question": "Why does React state behave like a snapshot?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains why React state behaves like a snapshot, covering key aspects such as immutability, re-renders, and event handlers, which align well with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "updating-objects-in-state",
+                        "file": "updating-objects-in-state.md",
+                        "section": "Why is mutating state not recommended in React?",
+                        "url": "https://react.dev/learn/updating-objects-in-state"
+                    },
+                    {
+                        "title": "components-and-hooks-must-be-pure",
+                        "file": "components-and-hooks-must-be-pure.md",
+                        "section": "Props and state are immutable",
+                        "url": "https://react.dev/reference/rules/components-and-hooks-must-be-pure"
+                    }
+                ],
+                "citation_reason": "The citations from 'updating-objects-in-state' and 'components-and-hooks-must-be-pure' do not directly support the claims made about React state behaving like a snapshot. The first citation discusses mutating state, which is not directly related to the snapshot behavior, and the second citation mentions immutability but does not elaborate on the snapshot concept as described in the answer."
+            }
+        },
+        {
+            "id": 65,
+            "question": "How does React process multiple state updates in one event handler?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how React processes multiple state updates in one event handler, detailing the batching mechanism and its implications for performance."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding how React processes multiple state updates through batching."
+            }
+        },
+        {
+            "id": 66,
+            "question": "How can component state be reset when switching views?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to reset component state when switching views using a different `key`, and provides a relevant example to illustrate the concept."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding resetting component state with a key."
+            }
+        },
+        {
+            "id": 67,
+            "question": "How should I decide what state to store?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by outlining principles for deciding what state to store, including avoiding redundancy and focusing on changing data."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding what state to store in an application."
+            }
+        },
+        {
+            "id": 68,
+            "question": "What is lifting state up?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the concept of lifting state up, including the process and purpose, which aligns perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding lifting state up in React."
+            }
+        },
+        {
+            "id": 69,
+            "question": "When is a reducer useful instead of multiple useState calls?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining when a reducer is useful compared to multiple useState calls, highlighting scenarios such as complex state updates, shared logic, debugging, testing, and structure."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "useActionState",
+                        "file": "useActionState.md",
+                        "section": "How is `useActionState` different from `useReducer`?",
+                        "url": "https://react.dev/reference/react/useActionState"
+                    }
+                ],
+                "citation_reason": "The citation from 'useActionState' does not support the claims about the benefits of using a reducer over multiple useState calls, as it focuses on the differences between useActionState and useReducer rather than the advantages of using a reducer."
+            }
+        },
+        {
+            "id": 70,
+            "question": "How can reducer state be shared through context?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to share reducer state through context, including creating contexts, a provider component, and using the context in components."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding sharing reducer state through context."
+            }
+        },
+        {
+            "id": 71,
+            "question": "How do I write a custom Hook to reuse stateful logic?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to write a custom Hook, including the necessary steps and an illustrative example, which aligns perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The citation provided discusses how custom Hooks share stateful logic but not state itself, which partially supports the answer's explanation of writing a custom Hook. However, it does not directly address the steps for writing a custom Hook or the example provided in the generated answer."
+            }
+        },
+        {
+            "id": 72,
+            "question": "How can a component synchronize with an external system?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to use Effects in React to synchronize with an external system, including a relevant example and mentioning cleanup logic."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding how components can synchronize with external systems using Effects and the useEffect hook."
+            }
+        },
+        {
+            "id": 73,
+            "question": "What is the lifecycle of a React Effect?",
+            "answer_relevance": {
+                "relevance_score": 4,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer provides relevant information about the lifecycle of a React Effect, including synchronization, re-synchronization, and cleanup. However, it lacks a concise summary of the starting and stopping of synchronization and does not explicitly mention cleaning up when the Effect is removed, which are key points in the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the lifecycle of a React Effect."
+            }
+        },
+        {
+            "id": 74,
+            "question": "How can event-specific logic be separated from Effect logic?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by providing clear guidelines on how to separate event-specific logic from Effect logic, including examples and explanations that align with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding separating event-specific logic from Effect logic and the importance of using separate Effects for different synchronization processes."
+            }
+        },
+        {
+            "id": 75,
+            "question": "How can I remove unnecessary useEffect dependencies?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by providing clear steps on how to remove unnecessary dependencies from a useEffect, including identifying dependencies, removing them, verifying with a linter, and testing the effect."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding removing unnecessary useEffect dependencies."
+            }
+        },
+        {
+            "id": 76,
+            "question": "How can I calculate derived data without another Effect?",
+            "answer_relevance": {
+                "relevance_score": 0,
+                "relevance_category": "irrelevant",
+                "relevance_reason": "The generated answer does not address the user's question about calculating derived data without another Effect and instead states that the answer could not be found, which is irrelevant to the question asked."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "No documentation context was available. The system correctly returned its fallback answer without generating citations."
+            }
+        },
+        {
+            "id": 77,
+            "question": "How can I update an array in state without mutating it?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to update an array in state without mutating it, providing specific methods and examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding updating arrays in state without mutation."
+            }
+        },
+        {
+            "id": 78,
+            "question": "How should I update a nested object in state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by explaining how to update a nested object in state, emphasizing the importance of avoiding direct mutation and providing a clear example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context, including the avoidance of direct mutation, the use of spread syntax, and the emphasis on maintaining immutability.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the answer regarding updating nested objects in state and maintaining immutability."
+            }
+        },
+        {
+            "id": 79,
+            "question": "How do JavaScript expressions work inside JSX?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how JavaScript expressions work inside JSX, including the use of curly braces and providing examples for embedding variables, using functions, conditional rendering, and complex expressions."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of JavaScript expressions in JSX."
+            }
+        },
+        {
+            "id": 80,
+            "question": "How do I write markup in a React component?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to write markup in a React component using JSX, including steps and an example, which aligns perfectly with the user's question."
+            },
+            "faithfulness": {
+                "faithfulness_score": 4,
+                "faithfulness_reason": "The answer is mostly supported by the context, but there is a minor unsupported detail regarding the use of 'className' instead of 'class'. The context specifies that JSX is stricter than HTML, which implies that 'className' should be used, but the generated answer does not clarify this distinction.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "Writing markup with JSX",
+                        "file": "index.md",
+                        "section": "Writing markup with JSX",
+                        "url": "https://react.dev/learn"
+                    }
+                ],
+                "citation_reason": "The citation from 'index.md' does not specifically support the claims made in the generated answer about returning JSX and wrapping elements in a single parent tag. The other citations from 'describing-the-ui.md' and 'writing-markup-with-jsx.md' do support the claims made in the answer."
+            }
+        },
+        {
+            "id": 81,
+            "question": "How do I export a reusable component from a separate file?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to export a reusable component from a separate file, including the necessary steps and code examples."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 2,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "createContext",
+                        "file": "createContext.md",
+                        "section": "Importing and exporting context from a file",
+                        "url": "https://react.dev/reference/react/createContext"
+                    },
+                    {
+                        "title": "your-first-component",
+                        "file": "your-first-component.md",
+                        "section": "Nesting and organizing components",
+                        "url": "https://react.dev/learn/your-first-component"
+                    }
+                ],
+                "citation_reason": "The citations from 'createContext.md' and 'your-first-component.md' do not support the claims made in the generated answer about exporting components. The relevant citations should focus on importing and exporting components specifically, which are covered in 'describing-the-ui.md' and 'importing-and-exporting-components.md'."
+            }
+        },
+        {
+            "id": 82,
+            "question": "How can I break a UI into React components?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the question by providing clear steps on how to break a UI into React components, including identifying elements, creating components, nesting them, and organizing code."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding breaking a UI into React components, including the creation, nesting, and naming conventions of components."
+            }
+        },
+        {
+            "id": 83,
+            "question": "What happens during React's render and commit phases?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what happens during React's render and commit phases, detailing the processes involved in both phases."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the render and commit phases in React."
+            }
+        },
+        {
+            "id": 84,
+            "question": "How does React represent the UI as a tree?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how React represents the UI as a tree, detailing the component structure and the significance of the tree model in managing relationships and optimizing rendering."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "Both citations correctly support the claims made in the generated answer regarding React's representation of the UI as a tree and the concept of the render tree."
+            }
+        },
+        {
+            "id": 85,
+            "question": "How do I handle a text input using React state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to handle a text input using React state, including the use of the `useState` hook, state variable declaration, and updating the state in an onChange handler."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding handling text input using React state."
+            }
+        },
+        {
+            "id": 86,
+            "question": "How can I reference a DOM node without causing a re-render?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to reference a DOM node without causing a re-render by using the `useRef` Hook, including necessary code examples and explanations."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of the `useRef` Hook to reference a DOM node without causing a re-render."
+            }
+        },
+        {
+            "id": 87,
+            "question": "What is the difference between a ref value and state?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the difference between a ref value and state, covering key aspects such as re-rendering behavior and mutability."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the differences between refs and state."
+            }
+        },
+        {
+            "id": 88,
+            "question": "How do I get the pending status of a parent form?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to get the pending status of a parent form using the `useFormStatus` Hook, including necessary steps and an example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of the `useFormStatus` Hook and its `pending` property."
+            }
+        },
+        {
+            "id": 89,
+            "question": "How can I handle a form submission with the React form action prop?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to handle a form submission using the React form action prop, including a clear example and relevant steps."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of the `action` prop in React forms."
+            }
+        },
+        {
+            "id": 90,
+            "question": "How do I make an input controlled by React?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to make an input controlled by React, detailing the use of the `value` prop, `onChange` handler, and providing a clear example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding controlled inputs in React."
+            }
+        },
+        {
+            "id": 91,
+            "question": "How can I create a controlled select dropdown?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to create a controlled select dropdown, detailing the necessary steps and providing a relevant code example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The citation from the 'select.md' file supports the claims made in the generated answer about creating a controlled select dropdown in React, including the use of the `value` prop and the necessity of an `onChange` handler."
+            }
+        },
+        {
+            "id": 92,
+            "question": "How do I create a controlled textarea?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains how to create a controlled textarea, detailing the necessary steps and providing a relevant code example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding controlled textareas and the necessity of the `value` and `onChange` props."
+            }
+        },
+        {
+            "id": 93,
+            "question": "What does useActionState return?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely answers the question by detailing the three values returned by useActionState, which aligns perfectly with the expected answer."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the return values of `useActionState`."
+            }
+        },
+        {
+            "id": 94,
+            "question": "What does useOptimistic do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what useOptimistic does, including its purpose and how it functions within a React component, along with a relevant example."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer about the `useOptimistic` Hook and its functionality."
+            }
+        },
+        {
+            "id": 95,
+            "question": "What does the use client directive do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of the 'use client' directive, including its function in marking a module as client code and its implications for React Server Components."
+            },
+            "faithfulness": {
+                "faithfulness_score": 4,
+                "faithfulness_reason": "The answer is mostly supported by the context, but it incorrectly states that the `'use client'` directive is used with React Server Components, while it is specifically for Client Components.",
+                "unsupported_claims": [
+                    "'use client' directive is used with React Server Components"
+                ]
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "server-components",
+                        "file": "server-components.md",
+                        "section": "There is no directive for Server Components."
+                    },
+                    {
+                        "title": "directives",
+                        "file": "directives.md",
+                        "section": "Directives"
+                    },
+                    {
+                        "title": "use-server",
+                        "file": "use-server.md",
+                        "section": "'use server'"
+                    }
+                ],
+                "citation_reason": "The citations from 'server-components.md', 'directives.md', and 'use-server.md' do not support the claims made in the generated answer about the 'use client' directive. The relevant citation from 'use-client.md' is present, but the other citations are unrelated to the 'use client' directive."
+            }
+        },
+        {
+            "id": 96,
+            "question": "What is the use server directive for?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains the purpose of the 'use server' directive in React Server Components, including its function, placement, and intended use cases."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 3,
+                "citation_category": "partially_correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [
+                    {
+                        "title": "use-client",
+                        "file": "use-client.md",
+                        "section": "Caveats",
+                        "url": "https://react.dev/reference/rsc/use-client"
+                    }
+                ],
+                "citation_reason": "The citations from 'directives.md' and 'use-server.md' support the claims about the 'use server' directive, but the citation from 'use-client.md' is irrelevant to the topic and does not support the answer."
+            }
+        },
+        {
+            "id": 97,
+            "question": "How can React DevTools help inspect a component?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses how React DevTools can help inspect a component by detailing the inspection of props and state, along with installation and usage instructions."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims in the generated answer are supported by the retrieved documentation context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "All citations correctly support the claims made in the generated answer regarding the use of React DevTools to inspect components, including installation, accessing the Components tab, and inspecting components."
+            }
+        },
+        {
+            "id": 98,
+            "question": "Does the React documentation describe a built-in Hook named useMagicState?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the user's question by stating that the information is not available in the documentation."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The generated answer correctly states that the React documentation does not mention a built-in Hook named useMagicState, and the citations provided support the claim that React has built-in Hooks like useState, useContext, and useEffect, but not useMagicState."
+            }
+        },
+        {
+            "id": 99,
+            "question": "Does React provide a built-in Hook named useDatabaseSync for automatic database synchronization?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely addresses the user's question by stating that the information is not available in the documentation."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "The answer correctly states that the information could not be found in the provided documentation.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 0,
+                "citation_category": "incorrect",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The generated answer correctly states that the documentation does not provide information about a built-in Hook named useDatabaseSync, and there are no citations that support the existence of such a Hook."
+            }
+        },
+        {
+            "id": 100,
+            "question": "What does the React use API do?",
+            "answer_relevance": {
+                "relevance_score": 5,
+                "relevance_category": "relevant",
+                "relevance_reason": "The generated answer directly and completely explains what the React use API does, including its ability to read resources like Promises or context during rendering."
+            },
+            "faithfulness": {
+                "faithfulness_score": 5,
+                "faithfulness_reason": "All factual claims are supported by the context.",
+                "unsupported_claims": []
+            },
+            "citation_correctness": {
+                "citation_correctness_score": 5,
+                "citation_category": "correct",
+                "invalid_citations": [],
+                "citations_not_in_context": [],
+                "unsupported_citations": [],
+                "citation_reason": "The citation from the 'use' section directly supports the claim about the `use` API allowing reading a resource during rendering, such as a Promise or context. The other citations, while not directly related to the `use` API, do not contradict the answer and are not necessary for its correctness."
+            }
+        }
+    ]
+}

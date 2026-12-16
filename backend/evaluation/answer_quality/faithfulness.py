@@ -2,7 +2,13 @@
 import json
 
 from rag.generator import llm
+from pydantic import BaseModel, Field
 
+
+class FaithfulnessEvaluation(BaseModel):
+    score: int = Field(ge=0, le=5)
+    reason: str
+    unsupported_claims: list[str]
 
 def evaluate_faithfulness(question, generated_answer, retrieved_context):
     """
@@ -54,9 +60,15 @@ Return ONLY valid JSON in this format:
 }}
 """
 
-    response = llm.invoke(prompt)
-    result = json.loads(response.content)
-    assert 0 <= int(result["score"]) <= 5
+    structured_llm = llm.with_structured_output(
+    FaithfulnessEvaluation
+)
+
+    result = structured_llm.invoke(prompt)
+
+    result = result.model_dump()
+    print("\nFAITHFULNESS RAW LLM RESPONSE:")
+    print(json.dumps(result, indent=2, ensure_ascii=False))
 
     score = result.get("score")
     reason = result.get("reason")
