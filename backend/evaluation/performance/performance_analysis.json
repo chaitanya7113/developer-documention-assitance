@@ -1,0 +1,73 @@
+{
+    "evaluation_phase": "Phase 9.4.5",
+    "api_latency": {
+        "total_requests": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "latency_ms": {
+            "average": 5904.874,
+            "median": 5780.03,
+            "minimum": 1704.525,
+            "maximum": 12296.982
+        }
+    },
+    "internal_pipeline_latency": {
+        "successful_questions": 100,
+        "average_measured_stage_total_ms": 5768.671,
+        "stages": {
+            "intent_detection": {
+                "average": 0.105,
+                "median": 0.069,
+                "minimum": 0.037,
+                "maximum": 0.952
+            },
+            "embedding": {
+                "average": 20.014,
+                "median": 13.768,
+                "minimum": 10.363,
+                "maximum": 183.552
+            },
+            "retrieval": {
+                "average": 56.715,
+                "median": 42.732,
+                "minimum": 9.901,
+                "maximum": 287.352
+            },
+            "reranking": {
+                "average": 1982.319,
+                "median": 1769.972,
+                "minimum": 654.669,
+                "maximum": 3784.683
+            },
+            "context_building": {
+                "average": 2.445,
+                "median": 1.723,
+                "minimum": 0.348,
+                "maximum": 17.93
+            },
+            "llm_generation": {
+                "average": 3861.263,
+                "median": 3849.14,
+                "minimum": 1193.517,
+                "maximum": 9032.577
+            },
+            "citation_building": {
+                "average": 0.374,
+                "median": 0.198,
+                "minimum": 0.04,
+                "maximum": 12.454
+            }
+        }
+    },
+    "token_usage": {
+        "total_input_tokens": 194410,
+        "total_output_tokens": 20953,
+        "total_tokens": 215363,
+        "average_tokens_per_question": 2153.63
+    },
+    "api_cost": {
+        "model": "gpt-4o-mini",
+        "total_cost_usd": 0.0417333,
+        "average_cost_per_question_usd": 0.00041733
+    }
+}
