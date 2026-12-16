@@ -11,6 +11,14 @@ backend/evaluation/answer_quality/test_citation_correctness.py
 backend/evaluation/answer_quality/test_faithfulness.py
 backend/evaluation/answer_quality/test_citation_llm.py
 
+
+#samples
+sample/*
+
+#Tests
+backend/tests/*
+
+
 # Django
 db.sqlite3
 *.log
